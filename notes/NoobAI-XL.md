@@ -1,0 +1,1 @@
+тестов не было, за исключением модели JANKUTrainedChenkinNoobai_v777

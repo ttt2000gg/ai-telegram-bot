@@ -1,0 +1,92 @@
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# Secrets
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+
+*.log
+*.jsonl
+logs/
+
+# =========================
+# Generated files
+# =========================
+
+outputs/
+output/
+generated/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# =========================
+# ComfyUI and more
+# =========================
+
+ComfyUI/
+ComfyUI-Manager/
+ComfyUI/venv/
+ComfyUI/models/
+ComfyUI/output/
+ComfyUI/input/
+ComfyUI/temp/
+ComfyUI/user/
+ComfyUI/__pycache__/
+
+# =========================
+# AI models
+# =========================
+
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+# Misc
+# =========================
+
+*.tmp
+*.temp
+snapshots/
+

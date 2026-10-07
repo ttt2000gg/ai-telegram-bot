@@ -1,0 +1,15 @@
+services:
+  bot:
+    build: .
+    container_name: ai_telegram_bot
+    restart: unless-stopped
+    network_mode: "host"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./src/workflows:/app/src/workflows:ro
+      - ./src:/app/src
+    environment:
+      - DB_URL=sqlite+aiosqlite:////app/data/bot.db
+      - COMFYUI_URL=http://127.0.0.1:8188
