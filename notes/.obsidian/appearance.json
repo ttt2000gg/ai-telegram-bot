@@ -1,1 +1,8 @@
-{}
+{
+  "enabledCssSnippets": [
+    "grafs"
+  ],
+  "cssTheme": "Obsidianite",
+  "theme": "obsidian",
+  "accentColor": ""
+}

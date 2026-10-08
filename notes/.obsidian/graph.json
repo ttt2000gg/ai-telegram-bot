@@ -6,17 +6,25 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
-  "colorGroups": [],
-  "collapse-display": true,
+  "colorGroups": [
+    {
+      "query": "file:План по созданию нейросетевого телеграм бота",
+      "color": {
+        "a": 1,
+        "rgb": 2726325
+      }
+    }
+  ],
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.550766188828473,
-  "repelStrength": 10,
+  "centerStrength": 0.401339109885782,
+  "repelStrength": 8.7829854273336,
   "linkStrength": 1,
-  "linkDistance": 270,
-  "scale": 1,
+  "linkDistance": 250,
+  "scale": 1.0136432647705078,
   "close": true
 }

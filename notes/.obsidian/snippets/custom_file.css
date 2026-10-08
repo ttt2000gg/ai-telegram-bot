@@ -1,0 +1,13 @@
+/* Увеличиваем конкретный узел на графе и делаем его фиолетовым */
+.graph-view.color-fill-tag-important,
+svg .node[data-id="/home/t2g/project/notes/План по созданию нейросетевого телеграм бота NSFW.md"] {
+    r: 12 !important; /* Стандартный радиус ~4-6, значение 12-16 сделает узел заметно крупнее */
+    fill: #a855f7 !important; /* Фиолетовый цвет узла */
+}
+
+/* Увеличиваем размер подписи к файлу на графе */
+svg .text[data-id="/home/t2g/project/notes/План по созданию нейросетевого телеграм бота NSFW.md"] {
+    font-size: 14px !important;
+    font-weight: bold !important;
+    fill: #a855f7 !important;
+}

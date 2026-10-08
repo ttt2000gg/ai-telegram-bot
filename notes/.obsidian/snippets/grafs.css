@@ -1,0 +1,10 @@
+/* Увеличиваем узел MyNote в Graph View */
+.graph-view .node[data-path="/home/t2g/project/notes/lol.md"] {
+    r: 12px !important;
+}
+
+/* Делаем подпись MyNote крупнее */
+.graph-view .node[data-path="/home/t2g/project/notes/lol.md"] + text {
+    font-size: 18px !important;
+    font-weight: bold !important;
+}
