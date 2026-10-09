@@ -1,0 +1,43 @@
+{
+  "shots": [
+    {
+      "id": "shot_001",
+      "scene_id": "scene_006",
+      "sequence": 1,
+      "duration_seconds": 5,
+      "camera": "Close-up on Ren's face, highlighting his confusion and realization",
+      "action": "Ren's eyes widen as he realizes the notebook's true nature, the handwriting matches his own",
+      "emotion": "Confusion, realization",
+      "visual_prompt": "Ren's face in close-up, warm lighting from the antique lamps, deep shadows, dust particles in the air",
+      "motion_prompt": "Ren's eyes widen, his hands tremble slightly as he holds the notebook",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_002",
+      "scene_id": "scene_006",
+      "sequence": 2,
+      "duration_seconds": 4,
+      "camera": "Wide shot of Ren, showing his entire body and the shop's interior",
+      "action": "Ren stands up, his hand instinctively reaching for the notebook on the counter",
+      "emotion": "Determination, tension",
+      "visual_prompt": "Ren standing in the middle of the shop, surrounded by old books and artifacts, the mechanical clock ticks in the background",
+      "motion_prompt": "Ren stands up, his hand reaches for the notebook, the clock's hands remain at 20:58",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003",
+      "scene_id": "scene_006",
+      "sequence": 3,
+      "duration_seconds": 6,
+      "camera": "Close-up on Ren's hand as it reaches for the lock",
+      "action": "Ren's hand reaches for the lock, his decision made, the tension builds as he prepares to confront his own psyche",
+      "emotion": "Tension, determination",
+      "visual_prompt": "Ren's hand in close-up, the door's lock in focus, the dim light from the antique lamps creates deep shadows",
+      "motion_prompt": "Ren's hand moves towards the lock, his fingers tremble slightly, the clock's ticking grows louder",
+      "dialogue": [],
+      "sound_effects": []
+    }
+  ]
+}

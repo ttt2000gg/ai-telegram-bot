@@ -1,0 +1,82 @@
+{
+  "shots": [
+    {
+      "id": "shot_001",
+      "scene_id": "scene_002",
+      "sequence": 1,
+      "duration_seconds": 5,
+      "camera": "Close-up on Ren's face as he reads the notebook's entries, his eyes widening in realization.",
+      "action": "Ren reads the notebook's entries, his eyes widening as he realizes the gravity of the situation.",
+      "emotion": "Fear and confusion",
+      "visual_prompt": "Close-up on Ren's face, low-key warm lighting from the antique lamps, deep shadows on his face, highlighting the dust particles in the air.",
+      "motion_prompt": "Ren's eyes widen in realization, his hands tremble slightly as he reads the notes.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_002",
+      "scene_id": "scene_002",
+      "sequence": 2,
+      "duration_seconds": 6,
+      "camera": "Cut to a close-up of the mechanical clock, its hands frozen at 20:58.",
+      "action": "The scene transitions to a close-up of the mechanical clock, emphasizing the time frozen at 20:58.",
+      "emotion": "Tension and anticipation",
+      "visual_prompt": "Close-up on the mechanical clock, low-key warm lighting, the clock's hands frozen at 20:58, casting deep shadows.",
+      "motion_prompt": "The clock's hands are frozen, the ticking sound echoes through the shop, adding to the tension.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003",
+      "scene_id": "scene_002",
+      "sequence": 3,
+      "duration_seconds": 5,
+      "camera": "Cut to a wide shot of Ren, looking towards the door as the knock is heard.",
+      "action": "Ren's head turns towards the door as the knock is heard, his heart races with anticipation.",
+      "emotion": "Fear and paranoia",
+      "visual_prompt": "Wide shot of Ren, low-key warm lighting, deep shadows, the door with the small window is in focus.",
+      "motion_prompt": "Ren's head turns quickly towards the door, his body tense and ready for the unknown visitor.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_004",
+      "scene_id": "scene_002",
+      "sequence": 4,
+      "duration_seconds": 7,
+      "camera": "Cut to a close-up of Ren's hand reaching for the door, hesitating.",
+      "action": "Ren hesitates, his hand reaching for the door, unsure of what to do.",
+      "emotion": "Doubt and uncertainty",
+      "visual_prompt": "Close-up on Ren's hand, low-key warm lighting, the door with the small window is in focus, the air is thick with tension.",
+      "motion_prompt": "Ren's hand trembles as it reaches for the door, hesitating before making contact.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_005",
+      "scene_id": "scene_002",
+      "sequence": 5,
+      "duration_seconds": 4,
+      "camera": "Cut to a close-up of the notebook, the lock and key.",
+      "action": "Ren's eyes dart to the notebook, considering the warnings inside.",
+      "emotion": "Reflection and contemplation",
+      "visual_prompt": "Close-up on the notebook, low-key warm lighting, the lock and key are in focus, the pages are slightly open.",
+      "motion_prompt": "Ren's eyes flicker to the notebook, his thoughts racing as he considers the warnings.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_006",
+      "scene_id": "scene_002",
+      "sequence": 6,
+      "duration_seconds": 4,
+      "camera": "Cut to a wide shot of Ren, looking down at the notebook, then back to the door.",
+      "action": "Ren looks back and forth between the notebook and the door, weighing his options.",
+      "emotion": "Decision and resolve",
+      "visual_prompt": "Wide shot of Ren, low-key warm lighting, the door and the notebook are in focus.",
+      "motion_prompt": "Ren's head moves back and forth between the door and the notebook, his eyes focused and determined.",
+      "dialogue": [],
+      "sound_effects": []
+    }
+  ]
+}

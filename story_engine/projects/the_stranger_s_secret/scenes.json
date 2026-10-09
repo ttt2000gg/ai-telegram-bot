@@ -1,0 +1,39 @@
+{
+  "scenes": [
+    {
+      "id": "scene_001",
+      "title": "A Typical Day Turns Strange",
+      "purpose": "Introduce Yuki and her daily routine, leading to the unexpected encounter with Enigma.",
+      "summary": "Yuki, a 19-year-old college student, returns to her small Tokyo apartment after class. As she settles in, she hears a strange noise coming from her room. Investigating, she finds an unfamiliar young man claiming to know her from childhood. Skeptical, Yuki demands an explanation. The stranger, whose ID is 'Enigma', cryptically mentions a shared past but refuses to elaborate, hinting at a dark secret. As the scene ends, the tension between Yuki and Enigma builds, setting the stage for the psychological thriller to unfold.",
+      "location_id": "YukiApartment",
+      "character_ids": [
+        "Yuki",
+        "Enigma"
+      ],
+      "estimated_duration_seconds": 90
+    },
+    {
+      "id": "scene_002",
+      "title": "The Intruder's Knowledge",
+      "purpose": "Showcase Enigma's intimate knowledge of Yuki's life and routines, increasing her unease.",
+      "summary": "Despite Yuki's attempts to dismiss Enigma, he persistently follows her, showing knowledge of her daily life and routines. Yuki's initial unease turns into fear and confusion. She questions her memories, doubting her own reality. The stranger's behavior becomes more erratic and menacing. Yuki, now deeply disturbed, seeks answers. She confronts him, demanding to know his true purpose. Enigma, with a sinister smile, reveals that he is a manifestation of Yuki's repressed memories and inner demons. The revelation shocks Yuki, realizing her own subconscious created him. As the scene ends, Yuki is left in a state of shock and self-realization.",
+      "location_id": "YukiApartment",
+      "character_ids": [
+        "Yuki",
+        "Enigma"
+      ],
+      "estimated_duration_seconds": 120
+    },
+    {
+      "id": "scene_003",
+      "title": "Confrontation and Revelation",
+      "purpose": "Climax the episode with Yuki's confrontation of her fears and the revelation of Enigma's true nature.",
+      "summary": "As the episode reaches its climax, Yuki, in a moment of self-realization, confronts her fears and banishes Enigma from her mind and apartment. The final scene shows Yuki alone, looking at the door with a mix of relief and dread, hinting at the unresolved mystery and the potential return of Enigma. The ending leaves the audience questioning the nature of reality and the power of the mind.",
+      "location_id": "YukiApartment",
+      "character_ids": [
+        "Yuki"
+      ],
+      "estimated_duration_seconds": 150
+    }
+  ]
+}

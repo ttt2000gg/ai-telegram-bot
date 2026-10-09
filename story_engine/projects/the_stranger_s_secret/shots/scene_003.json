@@ -1,0 +1,82 @@
+{
+  "shots": [
+    {
+      "id": "shot_003_001",
+      "scene_id": "scene_003",
+      "sequence": 1,
+      "duration_seconds": 4,
+      "camera": "High Angle Shot from above Yuki's bed, slightly tilted towards the door",
+      "action": "Yuki stands alone in the dimly lit bedroom, facing the door with a determined expression, her back to the viewer",
+      "emotion": "Determined, Fearful",
+      "visual_prompt": "Yuki's figure is illuminated by a single, flickering lamp, casting long shadows on the walls. Her long black hair contrasts with the dim room, her grey eyes focused and intense.",
+      "motion_prompt": "Yuki's breathing is steady but quick, her hand slightly trembling as she clenches it into a fist. The flickering lamp lightens for a moment, briefly highlighting her resolve before returning to the shadows.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003_002",
+      "scene_id": "scene_003",
+      "sequence": 2,
+      "duration_seconds": 3,
+      "camera": "Close-up on Yuki's face, then a quick cut to a Medium Shot of her in the center of the room",
+      "action": "Yuki takes a deep breath, her eyes closing for a moment as she gathers her courage. She opens them with a fierce determination, her voice firm as she speaks the first words of confrontation.",
+      "emotion": "Courage, Fear, Determination",
+      "visual_prompt": "Yuki's face is in the center of the frame, her eyes intense and focused. The flickering light accentuates the shadows on her face, adding to the eerie atmosphere.",
+      "motion_prompt": "Yuki's eyes narrow, her voice steady but firm as she speaks, 'Enough. Tell me who you are or leave my apartment.' The shadows on the wall behind her seem to move, mirroring her intensity.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003_003",
+      "scene_id": "scene_003",
+      "sequence": 3,
+      "duration_seconds": 5,
+      "camera": "Medium Shot of Yuki, Enigma appears in the background, moving into the frame",
+      "action": "Enigma appears in the doorway, his presence unsettling. Yuki's eyes follow him as he moves closer, her stance unwavering.",
+      "emotion": "Fearful, Determined",
+      "visual_prompt": "Enigma's figure is partially obscured by the shadows, his face only partially visible. Yuki's figure is in the center of the room, her stance firm, contrasting the eerie atmosphere.",
+      "motion_prompt": "Enigma moves slowly, his eyes locked on Yuki. Her gaze is unwavering, her body language showing her determination not to back down. The shadows on the wall behind them seem to grow, adding to the tension.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003_004",
+      "scene_id": "scene_003",
+      "sequence": 4,
+      "duration_seconds": 4,
+      "camera": "Close-up on Enigma's face, then a quick cut to a Two Shot of Yuki and Enigma",
+      "action": "Enigma's face is illuminated by the flickering light, his expression sinister. He speaks, revealing his true nature.",
+      "emotion": "Sinister, Revealing",
+      "visual_prompt": "Enigma's face is in the center of the frame, his eyes gleaming with a sinister light. Yuki's figure is partially visible in the background, her expression one of shock and disbelief.",
+      "motion_prompt": "Enigma's lips curl into a sinister smile as he speaks, 'I am the manifestation of your repressed memories, Yuki. Your inner demons brought me to life.' Yuki's eyes widen in shock, her body language changing from determination to disbelief and fear.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003_005",
+      "scene_id": "scene_003",
+      "sequence": 5,
+      "duration_seconds": 6,
+      "camera": "High Angle Shot from above, showing Yuki and Enigma in the center of the room",
+      "action": "Yuki, in a moment of self-realization, confronts her fears and banishes Enigma from her mind and apartment. Enigma's figure starts to fade, his expression one of triumph as he realizes he has won.",
+      "emotion": "Self-Realization, Relief, Dread",
+      "visual_prompt": "Yuki and Enigma's figures are in the center of the room, the shadows around them seem to swirl and dissipate as Yuki banishes Enigma. The flickering light dims, reflecting Yuki's inner turmoil and the fading of Enigma.",
+      "motion_prompt": "Yuki's eyes are wide with realization, her voice firm as she speaks, 'Go, and stay away from me.' Enigma's figure starts to fade, his smile turning into a look of triumph as he realizes he has won. The shadows on the wall behind them swirl and dissipate, reflecting Yuki's inner struggle and the fading of Enigma.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003_006",
+      "scene_id": "scene_003",
+      "sequence": 6,
+      "duration_seconds": 3,
+      "camera": "High Angle Shot from above Yuki, focusing on her alone in the room",
+      "action": "As the episode reaches its climax, Yuki, in a moment of self-realization, confronts her fears and banishes Enigma from her mind and apartment. The final scene shows Yuki alone, looking at the door with a mix of relief and dread, hinting at the unresolved mystery and the potential return of Enigma.",
+      "emotion": "Relief, Dread",
+      "visual_prompt": "Yuki's figure is in the center of the room, her back to the viewer, looking at the door. The shadows on the wall behind her are still, the flickering light reflecting her inner turmoil.",
+      "motion_prompt": "Yuki's breathing is steady but quick, her hand rubbing her forehead in a gesture of both relief and dread. The camera slowly zooms out, showing the empty apartment, the door still ajar, hinting at the unresolved mystery and the potential return of Enigma.",
+      "dialogue": [],
+      "sound_effects": []
+    }
+  ]
+}

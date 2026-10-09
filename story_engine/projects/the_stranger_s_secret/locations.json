@@ -1,0 +1,42 @@
+[
+  {
+    "id": "YukiApartment",
+    "name": "Yuki's Apartment",
+    "description": "A small, cozy apartment in Tokyo where Yuki lives. The interior is simple and reflects Yuki's personality—organized and calm. The apartment has two rooms: a living room and a bedroom, with a small kitchen and bathroom. The windows face the bustling streets of Tokyo, adding to the eerie atmosphere as the stranger follows her home each day, knowing her routine before she even steps inside her home. The apartment becomes the epicenter of the psychological struggle between Yuki and the stranger, Enigma, as the tension builds and the mystery deepens. The lighting in the apartment is dim, reflecting",
+    "visual_details": [
+      "A single, flickering lamp in the living room",
+      "The flickering shadows on the walls, enhancing the eerie atmosphere",
+      "The dimly lit bedroom, where Enigma first appears to Yuki"
+    ]
+  },
+  {
+    "id": "TokyoStreets",
+    "name": "Tokyo Streets",
+    "description": "The bustling streets of Tokyo, where Yuki is first approached by Enigma. The streets are filled with people, cars, and the typical energy of a busy city. The neon lights and signs reflect the vibrant, yet sometimes overwhelming, nature of Tokyo. It is on these streets that Yuki's life begins to intertwine with the mystery of Enigma, as he follows her, watching her, and waiting for the right moment to reveal his presence. The streets become a symbol of the everyday life Yuki tries to maintain, despite the growing unease and mystery surrounding her. The visual style of the streets is",
+    "visual_details": [
+      "Bright neon signs reflecting the energy and life of the city",
+      "The crowded sidewalks, filled with people going about their daily lives",
+      "The dimming light as the day progresses, mirroring the growing tension and mystery"
+    ]
+  },
+  {
+    "id": "CollegeCampus",
+    "name": "College Campus",
+    "description": "The college campus where Yuki studies. It is a place of learning, with classrooms, libraries, and students going about their daily routines. It is here that Yuki first encounters Enigma, though she does not realize it at the time. The campus becomes a secondary location of importance, as it is where the seeds of the mystery are first planted. The visual style of the campus is",
+    "visual_details": [
+      "The well-organized classrooms, reflecting the structured life of a student",
+      "The library, a place of knowledge and solitude, where Yuki often goes to study and think",
+      "The crowded cafeteria, where students gather to eat and socialize, yet Enigma manages to blend in, unnoticed"
+    ]
+  },
+  {
+    "id": "Enigma'sHideout",
+    "name": "Enigma's Hideout",
+    "description": "A mysterious and undisclosed location where Enigma resides. It is here that he has access to Yuki's memories and her life. The hideout is not physically shown in the episode, but its presence is felt, as Enigma seems to know everything about Yuki, even her most private thoughts. The hideout represents the unknown, the source of the mystery, and the place where Enigma's power over Yuki originates. The nature of Enigma's hideout is",
+    "visual_details": [
+      "A place of shadows and secrets, hidden from Yuki's view",
+      "The source of Enigma's knowledge and power over Yuki's life",
+      "A place of darkness, where Yuki's fears and doubts are manipulated and controlled"
+    ]
+  }
+]

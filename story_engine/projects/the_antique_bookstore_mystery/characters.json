@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Ren",
+    "name": "Ren",
+    "age": 24,
+    "appearance": "24-year-old book restorer with raucous chestnut hair, piercing amber eyes, and a pensive, yet pedantic and observant character",
+    "personality": [
+      "pensive",
+      "pedantic",
+      "observant"
+    ],
+    "default_clothing": "wears typical work attire for an antique bookstore, including a slightly wrinkled white shirt and black trousers",
+    "voice_description": "has a calm, yet slightly raspy voice that conveys his inner thoughts and worries"
+  },
+  {
+    "id": "TheMysteriousNotebook",
+    "name": "The Mysterious Notebook",
+    "age": 0,
+    "appearance": "leather-bound notebook with a lock and key, found in Ren's shop",
+    "personality": [],
+    "default_clothing": "",
+    "voice_description": "contains handwritten notes in Ren's own handwriting, warning him about an impending visitor"
+  },
+  {
+    "id": "TheUnknownVisitor",
+    "name": "The Unknown Visitor",
+    "age": 0,
+    "appearance": "a shadowy figure standing at the door of Ren's shop, knocking at 20:58",
+    "personality": [],
+    "default_clothing": "",
+    "voice_description": "speaks with a voice identical to Ren's, further blurring the lines between reality and illusion"
+  },
+  {
+    "id": "KyotosAntiqueBookstore",
+    "name": "Kyoto's Antique Bookstore",
+    "age": 0,
+    "appearance": "a quiet, dimly lit shop on the outskirts of Kyoto, filled with old books and artifacts",
+    "personality": [],
+    "default_clothing": "",
+    "voice_description": "its walls hold secrets and mysteries, waiting to be unraveled by Ren"
+  }
+]

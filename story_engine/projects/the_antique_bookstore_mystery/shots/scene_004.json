@@ -1,0 +1,108 @@
+{
+  "shots": [
+    {
+      "id": "shot_001",
+      "scene_id": "scene_004",
+      "sequence": 1,
+      "duration_seconds": 5,
+      "camera": "Low-angle shot from the floor, focusing on Ren's feet and the door.",
+      "action": "The door creaks open, revealing a shadowy figure standing at the threshold.",
+      "emotion": "Suspense, curiosity",
+      "visual_prompt": "A low-angle shot from the floor, showing Ren's feet and the door as it creaks open. The shadowy figure is partially visible, with a sense of mystery and impending danger.",
+      "motion_prompt": "The door slowly opens, revealing the shadowy figure's entrance. Ren's feet remain still, focusing on the unknown visitor.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_002",
+      "scene_id": "scene_004",
+      "sequence": 2,
+      "duration_seconds": 6,
+      "camera": "Close-up on Ren's face, then a cut to the visitor's face.",
+      "action": "Ren looks up at the visitor, his eyes widening in surprise and confusion.",
+      "emotion": "Confusion, surprise",
+      "visual_prompt": "A close-up on Ren's face, showing his surprise and confusion. The camera then cuts to the visitor's face, revealing their shadowy appearance and identical voice to Ren's.",
+      "motion_prompt": "Ren looks up at the visitor, his eyes widening in surprise and confusion. The camera cuts between Ren's face and the visitor's face, emphasizing the similarity and the blurring of reality.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003",
+      "scene_id": "scene_004",
+      "sequence": 3,
+      "duration_seconds": 5,
+      "camera": "Medium shot, focusing on Ren and the visitor.",
+      "action": "Ren and the visitor face each other, their eyes locked in a tense, silent confrontation.",
+      "emotion": "Tension, paranoia",
+      "visual_prompt": "A medium shot, showing Ren and the visitor facing each other. The lighting creates deep shadows, emphasizing the tension and paranoia between them.",
+      "motion_prompt": "Ren and the visitor face each other, their eyes locked in a tense, silent confrontation. The camera remains focused on their faces and upper bodies, capturing their body language and the growing tension.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_004",
+      "scene_id": "scene_004",
+      "sequence": 4,
+      "duration_seconds": 6,
+      "camera": "Close-up on Ren's hands, then a cut to the visitor's face.",
+      "action": "Ren's hands tremble as he speaks, his voice trembling with emotion.",
+      "emotion": "Fear, desperation",
+      "visual_prompt": "A close-up on Ren's hands, showing their trembling and the emotional turmoil. The camera then cuts to the visitor's face, revealing their calm, enigmatic expression.",
+      "motion_prompt": "Ren's hands tremble as he speaks, his voice trembling with emotion. The camera cuts between Ren's hands and the visitor's face, emphasizing the contrast between their states and the visitor's enigmatic nature.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_005",
+      "scene_id": "scene_004",
+      "sequence": 5,
+      "duration_seconds": 4,
+      "camera": "Medium shot, focusing on Ren and the visitor.",
+      "action": "The visitor speaks, their voice identical to Ren's, further blurring the lines between reality and illusion.",
+      "emotion": "Confusion, disbelief",
+      "visual_prompt": "A medium shot, showing Ren and the visitor facing each other. The lighting creates a sense of claustrophobia, with deep shadows and the dust particles in the lamplight emphasizing the confusion and disbelief.",
+      "motion_prompt": "The visitor speaks, their voice identical to Ren's, further blurring the lines between reality and illusion. Ren's expression shows confusion and disbelief, as he struggles to comprehend the situation.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_006",
+      "scene_id": "scene_004",
+      "sequence": 6,
+      "duration_seconds": 5,
+      "camera": "Close-up on Ren's face, then a cut to the visitor's face.",
+      "action": "Ren and the visitor continue their tense conversation, with Ren trying to make sense of the situation.",
+      "emotion": "Paranoia, desperation",
+      "visual_prompt": "A close-up on Ren's face, showing his growing paranoia and desperation. The camera then cuts to the visitor's face, revealing their calm, enigmatic expression.",
+      "motion_prompt": "Ren and the visitor continue their tense conversation, with Ren trying to make sense of the situation. The camera cuts between their faces, emphasizing the contrast between their states and the visitor's enigmatic nature.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_007",
+      "scene_id": "scene_004",
+      "sequence": 7,
+      "duration_seconds": 4,
+      "camera": "Wide shot, focusing on Ren and the visitor.",
+      "action": "The visitor's final warning leaves Ren in a state of growing paranoia and confusion.",
+      "emotion": "Confusion, fear",
+      "visual_prompt": "A wide shot, showing Ren and the visitor facing each other. The lighting creates a sense of claustrophobia, with deep shadows and the dust particles in the lamplight emphasizing the confusion and fear.",
+      "motion_prompt": "The visitor's final warning leaves Ren in a state of growing paranoia and confusion. Ren's body language shows his fear and the inability to comprehend the situation.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_008",
+      "scene_id": "scene_004",
+      "sequence": 8,
+      "duration_seconds": 6,
+      "camera": "Close-up on the mechanical clock, then a cut to Ren's face.",
+      "action": "The clock's hands remain frozen at 20:58, adding to the sense of timelessness and the blurring of reality.",
+      "emotion": "Paranoia, confusion",
+      "visual_prompt": "A close-up on the mechanical clock, showing its frozen hands at 20:58. The camera then cuts to Ren's face, revealing his growing paranoia and confusion.",
+      "motion_prompt": "The clock's hands remain frozen at 20:58, adding to the sense of timelessness and the blurring of reality. Ren's expression shows his growing paranoia and confusion, as he grapples with the situation.",
+      "dialogue": [],
+      "sound_effects": []
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "shots": [
+    {
+      "id": "shot_001",
+      "scene_id": "scene_005",
+      "sequence": 1,
+      "duration_seconds": 6,
+      "camera": "Close-up on Ren's face, low angle shot from the bookshelf, warm lighting",
+      "action": "Ren sits alone in his shop, his eyes darting around the room, taking in the details.",
+      "emotion": "Tension, unease",
+      "visual_prompt": "Ren's face in close-up, eyes scanning the room, slight frown, warm lighting from the antique lamps, deep shadows",
+      "motion_prompt": "Ren's head moves slightly, eyes focusing on different objects in the shop, hands resting on the counter, fingers tapping lightly",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_002",
+      "scene_id": "scene_005",
+      "sequence": 2,
+      "duration_seconds": 5,
+      "camera": "Wide shot of the shop, high angle from the ceiling, slightly tilted",
+      "action": "The camera pulls back to reveal the entire shop, emphasizing the isolation and the eerie atmosphere.",
+      "emotion": "Isolation, eeriness",
+      "visual_prompt": "Wide shot of the shop, low-key warm lighting, deep shadows, dust particles in the air, mechanical clock ticking, shelves filled with old books and artifacts",
+      "motion_prompt": "The camera pulls back slowly, revealing the empty shop, the ticking of the clock becomes more prominent, a slight breeze stirs the dust particles in the lamplight",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003",
+      "scene_id": "scene_005",
+      "sequence": 3,
+      "duration_seconds": 6,
+      "camera": "Close-up on the notebook, low angle from the counter, warm lighting",
+      "action": "Ren opens the mysterious notebook and begins to read the notes inside, his eyes widening as he pieces together the clues.",
+      "emotion": "Realization, shock",
+      "visual_prompt": "The notebook open on the counter, pages filled with Ren's handwriting, low-key warm lighting, dust particles floating in the air",
+      "motion_prompt": "Ren's fingers flip the pages quickly, his eyes widen as he reads, the camera focuses on the text and Ren's face, the ticking of the clock becomes more pronounced",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_004",
+      "scene_id": "scene_005",
+      "sequence": 4,
+      "duration_seconds": 4,
+      "camera": "Close-up on Ren's face, eye level from the counter, slightly tilted",
+      "action": "Ren's eyes dart back and forth as he tries to make sense of the warnings in the notebook.",
+      "emotion": "Confusion, fear",
+      "visual_prompt": "Ren's face in close-up, eyes darting, slight frown, warm lighting from the lamp, deep shadows",
+      "motion_prompt": "Ren's head moves quickly, eyes scanning the text, his fingers tighten around the notebook, the ticking of the clock echoes in the shop",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_005",
+      "scene_id": "scene_005",
+      "sequence": 5,
+      "duration_seconds": 5,
+      "camera": "Wide shot of Ren, low angle from the bookshelf, slightly tilted",
+      "action": "Ren stands up from the counter, his eyes focused on the clock as it approaches 21:00.",
+      "emotion": "Determination, fear",
+      "visual_prompt": "Ren standing in the shop, white shirt, black trousers, warm lighting from the lamps, deep shadows, mechanical clock ticking, shelves filled with old books and artifacts",
+      "motion_prompt": "Ren's eyes focus on the clock, his hand reaches for the door, the camera moves slightly to follow his action, the ticking of the clock becomes even more prominent",
+      "dialogue": [],
+      "sound_effects": []
+    }
+  ]
+}

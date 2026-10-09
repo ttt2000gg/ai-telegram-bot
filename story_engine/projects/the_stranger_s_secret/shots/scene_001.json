@@ -1,0 +1,69 @@
+{
+  "shots": [
+    {
+      "id": "shot_001",
+      "scene_id": "scene_001",
+      "sequence": 1,
+      "duration_seconds": 4,
+      "camera": "High-angle shot from above the door, showing Yuki entering her apartment",
+      "action": "Yuki enters her apartment, looking tired but composed after a long day of classes",
+      "emotion": "Yuki is tired but calm",
+      "visual_prompt": "A high-angle shot of Yuki entering her small, cozy Tokyo apartment. The camera focuses on her long black hair and grey eyes, reflecting the tiredness of a long day. The apartment interior is simple and organized, contrasting with the bustling streets of Tokyo visible through the windows.",
+      "motion_prompt": "Yuki walks in, closes the door, and hangs her bag on the hook, a routine action. The camera pans down to follow her movements, settling on her as she stands in the living room.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_002",
+      "scene_id": "scene_001",
+      "sequence": 2,
+      "duration_seconds": 6,
+      "camera": "Close-up on Yuki's face, then a pan to the living room",
+      "action": "Yuki hears a strange noise coming from her bedroom and investigates",
+      "emotion": "Curiosity turns to concern",
+      "visual_prompt": "The camera closes in on Yuki's face, capturing her confusion as she hears the noise. Her eyes widen, and she moves towards the bedroom. The camera pans to follow her, focusing on her determined yet cautious steps.",
+      "motion_prompt": "Yuki walks towards the bedroom, her steps becoming more cautious as the noise persists. The camera follows her, zooming in on her face to show her increasing concern.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_003",
+      "scene_id": "scene_001",
+      "sequence": 3,
+      "duration_seconds": 5,
+      "camera": "Close-up on Enigma, then a wide shot of Yuki and Enigma",
+      "action": "Yuki finds Enigma in her bedroom, claiming to know her from childhood",
+      "emotion": "Shock and skepticism",
+      "visual_prompt": "The camera focuses on Enigma's face, capturing his mysterious and piercing gaze. His young appearance contrasts with the dimly lit bedroom, adding to the eerie atmosphere. As Yuki enters the frame, the camera widens to show their confrontation.",
+      "motion_prompt": "Enigma stands calmly, his presence unsettling. Yuki enters the frame, her voice firm as she questions him. The camera captures their interaction, showing Yuki's shock and skepticism.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_004",
+      "scene_id": "scene_001",
+      "sequence": 4,
+      "duration_seconds": 4,
+      "camera": "Close-up on Enigma's face",
+      "action": "Enigma cryptically mentions a shared past but refuses to elaborate",
+      "emotion": "Mysterious and unsettling",
+      "visual_prompt": "The camera focuses on Enigma's face, capturing his cryptic smile and piercing gaze. The dim lighting from the flickering lamp shadows his features, enhancing the eerie atmosphere.",
+      "motion_prompt": "Enigma's voice is smooth but unsettling, hinting at a dark secret. The camera zooms in on his face, showing his mysterious and manipulative nature.",
+      "dialogue": [],
+      "sound_effects": []
+    },
+    {
+      "id": "shot_005",
+      "scene_id": "scene_001",
+      "sequence": 5,
+      "duration_seconds": 6,
+      "camera": "Wide shot of Yuki and Enigma, then a close-up on Yuki's face",
+      "action": "Tension builds as Enigma's presence becomes increasingly unsettling",
+      "emotion": "Fear and confusion",
+      "visual_prompt": "The camera captures a wide shot of Yuki and Enigma, showing their tense interaction. The dim lighting and flickering shadows add to the eerie atmosphere. As Yuki's fear increases, the camera zooms in on her face.",
+      "motion_prompt": "Yuki's voice becomes more urgent, demanding an explanation. Enigma remains cryptic, his presence unnerving her further. The camera captures their interaction, focusing on Yuki's fear and confusion.",
+      "dialogue": [],
+      "sound_effects": []
+    }
+  ]
+}

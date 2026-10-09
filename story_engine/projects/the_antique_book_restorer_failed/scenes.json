@@ -1,0 +1,67 @@
+{
+  "scenes": [
+    {
+      "id": "scene_001",
+      "title": "Ren's Antique Shop",
+      "purpose": "Establish the setting and introduce Ren working on his latest project, setting up the mystery of the leather notebook.",
+      "summary": "The scene opens with Ren working alone in his quiet antique shop, surrounded by old books and artifacts. He is focused on restoring a leather-bound notebook from the 19th century, his fingers carefully turning the pages. The only light comes from a single lamp on his desk, casting deep shadows across the room. The clock on the wall ticks loudly, marking the passage of time. As Ren works, he pauses, noticing a mysterious leather notebook on his desk among the old papers. The entries, written in his own handwriting, describe events from a first-person perspective and warn him not to open the door to someone at 21:00. The clock on the wall shows 20:58, and the door to the shop begins to knock.",
+      "location_id": "RenShop",
+      "character_ids": [
+        "Ren",
+        "LeatherNotebook"
+      ],
+      "estimated_duration_seconds": 30
+    },
+    {
+      "id": "scene_002",
+      "title": "The Knock at the Door",
+      "purpose": "Increase tension and paranoia as Ren must decide whether to open the door or not, setting up the confrontation with the mysterious visitor.",
+      "summary": "The scene begins with Ren staring at the door, the knocking growing louder and more insistent. He looks back at the leather notebook, the warning in the entries echoing in his mind. The clock on the wall ticks closer to 21:00, the tension in the room rising with each passing second. Ren hesitates, his hand reaching for the door handle. The knocking stops, and the room falls silent. Ren's hand trembles as he slowly opens the door, revealing the mysterious visitor on the other side.",
+      "location_id": "RenShop",
+      "character_ids": [
+        "Ren",
+        "MysteriousVisitor",
+        "LeatherNotebook"
+      ],
+      "estimated_duration_seconds": 40
+    },
+    {
+      "id": "scene_003",
+      "title": "Confrontation with the Visitor",
+      "purpose": "Show the blurring lines between reality and illusion as Ren grapples with the visitor's identity and the significance of the notebook's warnings.",
+      "summary": "The scene opens with Ren and the mysterious visitor facing each other in the dimly lit shop. The visitor's face is obscured by a wide-brimmed hat and a black trench coat, their voice eerily similar to Ren's but with a sinister undertone. The visitor hands Ren a key, saying it belongs to a house in Kyoto that Ren must visit. As Ren takes the key, he notices the address matches the one mentioned in the leather notebook. The visitor's voice echoes in Ren's mind, the warning about not opening the door at 21:00 seeming more ominous than ever. Ren hesitates, his mind racing with possibilities and paranoia.",
+      "location_id": "RenShop",
+      "character_ids": [
+        "Ren",
+        "MysteriousVisitor",
+        "LeatherNotebook"
+      ],
+      "estimated_duration_seconds": 50
+    },
+    {
+      "id": "scene_004",
+      "title": "The House and the Key",
+      "purpose": "Increase the sense of mystery and paranoia as Ren visits the house, discovering a deeper connection between the two locations.",
+      "summary": "The scene shifts to the mysterious house, Ren's shadow looming large in the dimly lit garden. He uses the key to unlock the gate, the creaking hinge adding to the eerie ambiance. As Ren enters the house, he finds it filled with old artifacts and books, similar to his own antique shop. The house seems to hold a powerful secret, drawing Ren deeper into its mystery. He begins to search the house, finding clues that connect the two locations and hint at a deeper plot.",
+      "location_id": "VisitorsHouse",
+      "character_ids": [
+        "Ren",
+        "LeatherNotebook"
+      ],
+      "estimated_duration_seconds": 40
+    },
+    {
+      "id": "scene_005",
+      "title": "The Cliffhanger",
+      "purpose": "End the episode with a cliffhanger, leaving the audience questioning the true nature of the visitor and the significance of the notebook's warnings.",
+      "summary": "The scene returns to Ren's antique shop, the clock on the wall showing 20:58 once more. Ren is standing in the center of the shop, the leather notebook in his hand, and a look of realization and horror on his face. The door begins to knock, the mysterious visitor's voice echoing in Ren's mind. The scene ends with Ren hesitating, the door knocking louder and louder, and the audience left to wonder what will happen next.",
+      "location_id": "RenShop",
+      "character_ids": [
+        "Ren",
+        "MysteriousVisitor",
+        "LeatherNotebook"
+      ],
+      "estimated_duration_seconds": 20
+    }
+  ]
+}

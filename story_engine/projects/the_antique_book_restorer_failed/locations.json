@@ -1,0 +1,46 @@
+[
+  {
+    "id": "RenShop",
+    "name": "Ren's Antique Shop",
+    "description": "A quiet, dusty antique shop on the outskirts of Kyoto, where Ren works alone restoring old books and manuscripts. The shop is filled with ancient artifacts and books, creating a claustrophobic and mysterious atmosphere. The only light comes from a single lamp on Ren's desk, casting deep shadows across the room. The clock on the wall ticks loudly, marking the passage of time as Ren works on his latest project, a leather-bound notebook from the 19th century. The air is thick with the scent of old paper and leather, and the faint sound of raindrops hitting the windows adds to the eerie ambiance. ",
+    "visual_details": [
+      "low-key warm lighting from a single lamp",
+      "deep shadows across the room",
+      "ancient artifacts and books scattered throughout",
+      "faint sound of raindrops hitting the windows"
+    ]
+  },
+  {
+    "id": "KyotoOutskirts",
+    "name": "Kyoto Outskirts",
+    "description": "The outskirts of Kyoto, where Ren's antique shop is located. The area is a mix of old and new, with traditional Japanese buildings and shops alongside modern structures. The rain has been falling steadily for hours, turning the streets into a maze of puddles and reflections. The sky is overcast, with dark clouds obscuring the sun and casting a gloomy atmosphere over the city. The streets are quiet, with only a few people hurrying along, their umbrellas bobbing up and down as they navigate the puddles. The air is thick with the scent of rain and the faint smell of cooking from the nearby foodst",
+    "visual_details": [
+      "mix of traditional and modern buildings",
+      "steady rain turning streets into puddles and reflections",
+      "overcast sky with dark clouds obscuring the sun",
+      "few people hurrying along, umbrellas bobbing up and down"
+    ]
+  },
+  {
+    "id": "MysteriousLeatherNotebook",
+    "name": "Mysterious Leather Notebook",
+    "description": "The leather-bound notebook that Ren discovers on his desk, filled with cryptic entries written in his own handwriting. The notebook is old and worn, with a dark brown leather cover and a simple brass clasp. The pages are yellowed and brittle, and the ink is faded, making the writing difficult to read. The entries describe events from a first-person perspective, warning Ren not to open the door to a mysterious visitor at 21:00. The notebook itself seems to hold a powerful secret, drawing Ren deeper into its mystery with each passing page.  ",
+    "visual_details": [
+      "dark brown leather cover with a simple brass clasp",
+      "yellowed and brittle pages",
+      "faded ink making the writing difficult to read",
+      "powerful secret held within the pages"
+    ]
+  },
+  {
+    "id": "VisitorsHouse",
+    "name": "Visitor's House",
+    "description": "The house of the mysterious visitor mentioned in the leather notebook. The house is located in a quiet, upscale neighborhood in Kyoto, hidden behind a high stone wall and a gate adorned with intricate carvings. The house itself is large and imposing, with a red tiled roof and a garden filled with ancient trees and carefully pruned shrubs. The windows are dark, and the curtains are drawn, giving the house an air of secrecy and mystery. The house is connected to Ren's antique shop by a series of events described in the leather notebook, hinting at a deeper connection between the two. ",
+    "visual_details": [
+      "high stone wall and gate with intricate carvings",
+      "large and imposing house with a red tiled roof",
+      "garden filled with ancient trees and carefully pruned shrubs",
+      "dark windows and drawn curtains giving the house an air of secrecy"
+    ]
+  }
+]
