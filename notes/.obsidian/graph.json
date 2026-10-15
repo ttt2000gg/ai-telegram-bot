@@ -15,16 +15,16 @@
       }
     }
   ],
-  "collapse-display": false,
+  "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
+  "nodeSizeMultiplier": 1.14021268215833,
+  "lineSizeMultiplier": 0.831429696730996,
   "collapse-forces": false,
-  "centerStrength": 0.401339109885782,
-  "repelStrength": 8.7829854273336,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 1.0136432647705078,
+  "centerStrength": 0.388735722725482,
+  "repelStrength": 8.40488381252462,
+  "linkStrength": 0.514769594328476,
+  "linkDistance": 326,
+  "scale": 0.6757621765136719,
   "close": true
 }

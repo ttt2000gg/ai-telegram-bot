@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Docker.md",
+                "file": "Kaleido-14B-S2V.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Docker"
+              "title": "Kaleido-14B-S2V"
             }
           }
         ]
@@ -189,30 +189,36 @@
   },
   "active": "02700ddb9779d991",
   "lastOpenFiles": [
+    "нейросетевые модели.md",
+    "Docker.md",
+    "Qwen-Image-2.1.md",
+    "Kaleido-14B-S2V.md",
+    "FLUX.1 Kontext dev.md",
+    "Illustrious-XL.md",
     "Pony Diffusion V6 XL.md",
+    "LTX-2.5.md",
+    "HunyuanVideo 1.5.md",
+    "Wan 2.2 A14B.md",
+    "Wan 2.2 TI2V-5B.md",
+    "Kling 3.0 Omni.md",
+    "Seedance 2.5.md",
+    "HunyuanCustom.md",
+    "Wan2GP.md",
+    "Qwen3.5-35B-A3B.md",
+    "LoRA.md",
+    "бот.md",
+    "web-site.md",
     "План по созданию нейросетевого телеграм бота NSFW.md",
     "промоушен.md",
-    "Docker.md",
     "game data base.md",
-    "web-site.md",
-    "Illustrious-XL.md",
     "NoobAI-XL.md",
-    "бот.md",
     "data base.md",
     "конструктор игр.md",
     "этап.md",
-    "монетизация.md",
-    "нейросетевые модели.md",
-    "2026-10-08.md",
     "plugins/lol-graph",
     "plugins",
-    "Заметка4.md",
     "Без названия.canvas",
     "Без названия.base",
-    "Этапы.md",
-    "Тест.md",
-    "Без названия 1.canvas",
-    "2026-10-05.md",
-    "Привет проверка.md"
+    "Без названия 1.canvas"
   ]
 }

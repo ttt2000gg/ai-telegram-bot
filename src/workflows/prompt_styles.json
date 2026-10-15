@@ -1,0 +1,14 @@
+{
+  "character": {
+    "positive_suffix": "1girl, beautiful face, detailed eyes, detailed skin texture, character design, masterpiece, best quality",
+    "negative": "worst quality, low quality, lowres, blurry, bad anatomy, bad hands, extra fingers, extra limbs, duplicate, text, watermark, signature, deformed face"
+  },
+  "location": {
+    "positive_suffix": "scenery, empty background, architectural detail, cinematic lighting, atmospheric, 8k resolution, depth of field, masterpiece, best quality",
+    "negative": "worst quality, low quality, lowres, blurry, human, person, text, watermark, signature, bad anatomy"
+  },
+  "general": {
+    "positive_suffix": "masterpiece, best quality, highly detailed, cinematic lighting, detailed background",
+    "negative": "worst quality, low quality, lowres, blurry, bad anatomy, bad hands, extra fingers, extra limbs, duplicate, text, watermark, signature"
+  }
+}

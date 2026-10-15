@@ -16,11 +16,11 @@
       "crop_h": 0,
       "target_width": 1024,
       "target_height": 1024,
-      "text_g": "embedding:lazynsfw, 1girl, solo, dark hair, blue eyes, highly detailed face, portrait, upper body, cinematic lighting, looking at viewer",
-      "text_l": "embedding:lazynsfw, 1girl, solo, dark hair, blue eyes, highly detailed face, portrait, upper body, cinematic lighting, looking at viewer",
+      "text_g": "masterpiece, best quality, highly detailed, cinematic lighting, detailed background",
+      "text_l": "masterpiece, best quality, highly detailed, cinematic lighting, detailed background",
       "clip": [
-        "72",
-        1
+        "82",
+        0
       ]
     },
     "class_type": "CLIPTextEncodeSDXL",
@@ -36,11 +36,11 @@
       "crop_h": 0,
       "target_width": 1024,
       "target_height": 1024,
-      "text_g": "embedding:lazynsfw, NSFW, lazyneg",
-      "text_l": "embedding:lazynsfw, NSFW, lazyneg",
+      "text_g": "worst quality, low quality, lowres, blurry, bad anatomy, bad hands, extra fingers, extra limbs, duplicate, text, watermark, signature",
+      "text_l": "worst quality, low quality, lowres, blurry, bad anatomy, bad hands, extra fingers, extra limbs, duplicate, text, watermark, signature",
       "clip": [
-        "72",
-        1
+        "82",
+        0
       ]
     },
     "class_type": "CLIPTextEncodeSDXL",
@@ -61,11 +61,11 @@
   },
   "76": {
     "inputs": {
-      "seed": 234892463545216,
+      "seed": 735597737135472,
       "steps": 30,
-      "cfg": 5,
+      "cfg": 9,
       "sampler_name": "euler_ancestral",
-      "scheduler": "sgm_uniform",
+      "scheduler": "karras",
       "denoise": 1,
       "model": [
         "72",
@@ -117,5 +117,19 @@
     "_meta": {
       "title": "Сохранить изображение"
     }
+  },
+  "82": {
+    "inputs": {
+      "stop_at_clip_layer": -2,
+      "clip": [
+        "72",
+        1
+      ]
+    },
+    "class_type": "CLIPSetLastLayer",
+    "_meta": {
+      "title": "Установить последний слой CLIP"
+    }
   }
 }
+

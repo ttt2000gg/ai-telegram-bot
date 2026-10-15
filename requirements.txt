@@ -1,7 +1,5 @@
-numpy
-fastapi
-uvicorn
-aiogram
-httpx
-python-dotenv
-
+aiogram>=3.4.1
+sqlalchemy[asyncio]>=2.0.28
+aiosqlite>=0.20.0
+python-dotenv>=1.0.1
+httpx>=0.24.0
