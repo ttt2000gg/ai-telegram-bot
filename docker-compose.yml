@@ -4,12 +4,22 @@ services:
     container_name: ai_telegram_bot
     restart: unless-stopped
     network_mode: "host"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
     env_file:
       - .env
     volumes:
       - ./data:/app/data
       - ./src/workflows:/app/src/workflows:ro
       - ./src:/app/src
+      - ./s2.cpp:/home/t2g/project/s2.cpp
     environment:
       - DB_URL=sqlite+aiosqlite:////app/data/bot.db
       - COMFYUI_URL=http://127.0.0.1:8188
+      - S2_ROOT=/home/t2g/project/s2.cpp
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility,graphics

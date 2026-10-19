@@ -21,6 +21,7 @@ ENV/
 
 .env
 .env.*
+*.db
 !.env.example
 
 # =========================
@@ -42,6 +43,9 @@ generated/
 *.jpg
 *.jpeg
 *.webp
+*.mp3
+*.wav
+*.ogg
 
 # =========================
 # ComfyUI and more
@@ -56,6 +60,7 @@ ComfyUI/input/
 ComfyUI/temp/
 ComfyUI/user/
 ComfyUI/__pycache__/
+s2.cpp/
 
 # =========================
 # AI models
