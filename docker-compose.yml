@@ -19,6 +19,7 @@ services:
       - ./src:/app/src
       - ./s2.cpp:/home/t2g/project/s2.cpp
       - ./data/huggingface:/root/.cache/huggingface
+      - /home/t2g/project/video_director:/app/video_director
     environment:
       - DB_URL=sqlite+aiosqlite:////app/data/bot.db
       - COMFYUI_URL=http://127.0.0.1:8188

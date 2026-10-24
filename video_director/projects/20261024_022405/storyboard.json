@@ -1,0 +1,407 @@
+{
+  "project_id": "20261024_022405",
+  "mode": "automatic",
+  "source": {
+    "alignment_file": "/home/t2g/project/video_director/alignment_output/alignment.json",
+    "audio_file": "/home/t2g/project/video_director/video_1.wav",
+    "language": "ru",
+    "duration_seconds": 85.124,
+    "phrase_count": 20,
+    "word_count": 192
+  },
+  "references": [
+    {
+      "index": 1,
+      "path": "/home/t2g/project/video_director/test.jpg",
+      "role": "Главный персонаж",
+      "note": "его имя Зюзик"
+    }
+  ],
+  "approved": true,
+  "prompt_generation": {
+    "method": "one_ollama_request_per_shot",
+    "completed": 13,
+    "total": 13
+  },
+  "storyboard": {
+    "title": "Кадры для видео о сахарной браге",
+    "concept": "Компактная раскадровка из 10 кадров, объединяющих фразы по смысловым блокам, сохраняющая визуальную непрерывность и стиль анимационного видео с главным персонажем Зюзиком.",
+    "visual_style": "Яркий, слегка грубоватый 2D-анимационный стиль. Персонаж — Зюзик в повседневной одежде (худи или фланелевая рубашка). Фон: простая кухня или гараж с разбросанными предметами.",
+    "audio_duration_seconds": 85.124,
+    "shots": [
+      {
+        "shot_id": "shot_001",
+        "start_seconds": 0.0,
+        "end_seconds": 12.67,
+        "duration_seconds": 12.67,
+        "phrase_indices": [
+          1,
+          2
+        ],
+        "narration_segment": "Привет, мобой. Денег нет, а бухать хочется. Выход есть. Сегодня мы будем готовить сахарную брагу, чтобы у тебя дома получилось ядерная смесь, которую даже дед не рискнет попробовать.",
+        "visual_description": "Зюзик сидит за столом с пустой бутылкой и печально смотрит на неё, потом поднимает глаза в камеру с хитрой улыбкой.",
+        "action": "Зюзик предлагает идею сделать брагу вместо того чтобы пить воду.",
+        "location": "Кухня или гараж",
+        "camera": "Средний план, статичная камера, взгляд героя на зрителя.",
+        "mood": "Ироничный, интригующий",
+        "image_prompt": "Medium shot of Zyuzik sitting at a cluttered kitchen table with a plain background, wearing a casual hoodie in a bright and slightly rough 2D animation style. He holds an empty bottle on the table, looking at it sadly first, then shifts his gaze directly to the camera with a cunning smile. On the table, scattered sugar and the empty bottle are visible. The lighting is warm and even, highlighting the character's expressive face. Static camera angle focused on the character breaking the fourth wall, creating an ironic and intriguing mood.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Зюзик одет в одну и ту же одежду; на столе видны пустая бутылка и сахар."
+      },
+      {
+        "shot_id": "shot_002",
+        "start_seconds": 12.67,
+        "end_seconds": 23.86,
+        "duration_seconds": 11.19,
+        "phrase_indices": [
+          3,
+          4
+        ],
+        "narration_segment": "Нам понадобятся всего три ингредиента. Дрожжи, сахар и вода. Пропорции такие. Один килограмм сахара на четыре литра воды и двадцать грамм спиртовых дрожжей.",
+        "visual_description": "Крупный план стола с тремя банками/пачками: дрожжи, сахар и кружка с водой.",
+        "action": "Показываются три необходимых ингредиента с указанием пропорций.",
+        "location": "Тот же стол",
+        "camera": "Верхний ракурс (flat lay), фокус на ингредиентах.",
+        "mood": "Информативный, простой",
+        "image_prompt": "Top-down flat lay shot of a wooden kitchen table, close-up focusing on three specific ingredients arranged neatly: a glass jar of active dry yeast, a bag of white granulated sugar, and a clear mug filled with water. The packaging labels for the yeast and sugar are visible and legible, indicating the recipe proportions of 1 kilogram of sugar to 4 liters of water and 20 grams of yeast. A character named Zyuzyk, wearing a casual hoodie, is partially visible in the lower frame with his hands resting near the ingredients or slightly holding them, maintaining continuity with his previous appearance. The background is a simple, cluttered kitchen or garage setting with scattered items, rendered in a bright, slightly rough 2D animation style with soft, even lighting suitable for an informative mood.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Сахар и дрожжи те же самые; Зюзика видно частично или руки держат предметы."
+      },
+      {
+        "shot_id": "shot_003",
+        "start_seconds": 23.86,
+        "end_seconds": 28.5,
+        "duration_seconds": 4.64,
+        "phrase_indices": [
+          5
+        ],
+        "narration_segment": "Если у тебя по-другому, я ебал это считать, поэтому калькулятор сам откроешь.",
+        "visual_description": "Зюзик показывает телефон с открытым калькулятором или просто улыбается, намекая на простоту.",
+        "action": "Игра слов про то, что считать не нужно, так как калькулятор откроется сам.",
+        "location": "Тот же стол",
+        "camera": "Близкий план лица Зюзика.",
+        "mood": "Саркастичный",
+        "image_prompt": "Close-up of Zyuzik, a character in a casual hoodie or flannel shirt, sitting at the same wooden table with three ingredient containers (yeast, sugar, and a glass of water) visible in the blurred background. He holds up a smartphone displaying an open calculator app with a smug, sarcastic smirk on his face, gesturing slightly as if saying it's effortless. The scene is lit with bright, even studio lighting typical of 2D animation, creating a clean but slightly rough-edged aesthetic. Composition centers on Zyuzik's upper body and the phone screen against a simple kitchen backdrop scattered with everyday items. High-quality 2D animated style, vibrant colors, expressive character design, shallow depth of field focusing on the character and phone while keeping the ingredients softly in focus.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Зюзик в той же одежде; телефон появляется или уже на столе."
+      },
+      {
+        "shot_id": "shot_004",
+        "start_seconds": 28.5,
+        "end_seconds": 33.81,
+        "duration_seconds": 5.31,
+        "phrase_indices": [
+          6
+        ],
+        "narration_segment": "Берем кастрюльку. Наливаем туда литр воды и греем до 40 градусов.",
+        "visual_description": "Зюзик наливает воду в кастрюлю и ставит её на плиту.",
+        "action": "Подготовка воды до 40 градусов.",
+        "location": "Кухня",
+        "camera": "Средний план, вид сверху на плиту.",
+        "mood": "Действие, процесс",
+        "image_prompt": "Medium shot from a high angle looking down at a stove, Zyzik wearing a casual hoodie pouring water into an aluminum pot and placing it on the burner, kitchen setting with scattered everyday items in the background, bright slightly rough 2D animation style, clear visual continuity showing the same pot and water as previous scenes, warm overhead lighting highlighting the cooking action, dynamic composition focusing on the hand movement and the pot.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Вода та же самая; кастрюля такая же."
+      },
+      {
+        "shot_id": "shot_005",
+        "start_seconds": 33.81,
+        "end_seconds": 36.83,
+        "duration_seconds": 3.02,
+        "phrase_indices": [
+          7
+        ],
+        "narration_segment": "Засыпаем сахар и размешиваем ёпта.",
+        "visual_description": "Зюзик сыплет сахар в горячую воду и vigorously размешивает ложкой.",
+        "action": "Растворение сахара.",
+        "location": "Кухня",
+        "camera": "Близкий план кастрюли, видны руки Зюзика.",
+        "mood": "Динамичный",
+        "image_prompt": "Close-up shot of a stainless steel pot on a stovetop containing steaming hot water with Zyzik's hands vigorously stirring granulated sugar until it dissolves completely. The character wears a casual oversized hoodie and work gloves stained with flour. The scene is set in a messy kitchen background with scattered utensils, featuring bright warm lighting that highlights the steam rising from the liquid. Dynamic composition emphasizing the swirling motion of the spoon and the texture of the dissolving sugar, rendered in a vibrant slightly rough 2D animation style consistent with a compact storyboard sequence.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Сахар тот же; вода кипит или тёплая."
+      },
+      {
+        "shot_id": "shot_006",
+        "start_seconds": 36.83,
+        "end_seconds": 40.41,
+        "duration_seconds": 3.58,
+        "phrase_indices": [
+          8
+        ],
+        "narration_segment": "Когда сахар растворился, доливаем оставшуюся воду.",
+        "visual_description": "Зюзик доливает оставшуюся воду в кастрюлю после растворения сахара.",
+        "action": "Доводим смесь до нужного объема.",
+        "location": "Кухня",
+        "camera": "Средний план, вид на кастрюлю.",
+        "mood": "Незатяжной процесс",
+        "image_prompt": "A bright, slightly rough 2D animation style medium shot focusing on a pot on a stove in a simple kitchen with scattered items around. The character Zyuzik, wearing casual clothes like a hoodie or flannel shirt, is carefully pouring the remaining water into the pot where sugar has already completely dissolved. The water level inside the pot is visibly rising. Soft, natural kitchen lighting illuminates the scene without dramatic shadows, creating a relaxed and unhurried mood. The composition centers on the pot and Zyuzik's action of adding water, maintaining visual continuity with the previous shot while depicting this new step in the process.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Сахар полностью растворился; уровень воды растет."
+      },
+      {
+        "shot_id": "shot_007",
+        "start_seconds": 40.41,
+        "end_seconds": 48.78,
+        "duration_seconds": 8.37,
+        "phrase_indices": [
+          9,
+          10
+        ],
+        "narration_segment": "Также можете спиздить у бабки на улице пару груш или слив и перемолоть в пюре, чтобы эта жижа была с фруктовыми нотками.",
+        "visual_description": "Зюзик показывает пюре из груш/слив, которое добавляет в смесь.",
+        "action": "Добавление фруктового пюре для аромата.",
+        "location": "Кухня (или стол)",
+        "camera": "Средний план, руки Зюзика с миской пюре.",
+        "mood": "Творческий подход",
+        "image_prompt": "Medium shot of Zyuzik in a casual flannel shirt standing in a cluttered kitchen with scattered items on the counter, holding a bowl of fresh fruit puree made from pears or plums and pouring it into a mixing pot; his hands are visible as he adds the mixture to enhance the fruity notes of the blend, natural bright lighting illuminating the fresh texture of the puree and Zyuzik's cheerful creative expression, 2D animation style with slightly rough textures and vibrant colors, focused composition on the action of pouring against the busy kitchen background.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Пюре выглядит свежим; Зюзик в той же одежде."
+      },
+      {
+        "shot_id": "shot_008",
+        "start_seconds": 48.78,
+        "end_seconds": 54.7,
+        "duration_seconds": 5.92,
+        "phrase_indices": [
+          11,
+          12
+        ],
+        "narration_segment": "Время для наших кинтов дрожжей. Хуярем 20 грамм в этом месиво и размешиваем.",
+        "visual_description": "Зюзик сыпает дрожжи в сладкую смесь и размешивает всё vigorously.",
+        "action": "Внесение дрожжей и активное перемешивание.",
+        "location": "Кухня",
+        "camera": "Крупный план кастрюли, видны дрожжи и ложка.",
+        "mood": "Кульминация процесса",
+        "image_prompt": "Close-up shot of a large metal mixing bowl on a cluttered kitchen counter, thick sweet batter filling the bowl with a smooth, homogeneous texture, a spoon actively stirring and folding vibrant yellow yeast into the mixture creating dynamic swirls and bubbles, Zyzik wearing a casual flannel shirt leaning over the bowl to vigorously mix the ingredients, bright warm kitchen lighting reflecting off the wet batter and metal surface, shallow depth of field keeping the bowl and action sharp while the background of scattered kitchen utensils is softly blurred, vibrant 2D animation style with bold outlines and saturated colors, dynamic composition emphasizing the mixing motion, energetic atmosphere.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Дрожжи добавлены; смесь однородная."
+      },
+      {
+        "shot_id": "shot_009",
+        "start_seconds": 54.7,
+        "end_seconds": 60.8,
+        "duration_seconds": 6.1,
+        "phrase_indices": [
+          13,
+          14
+        ],
+        "narration_segment": "Всё ёпта. Теперь осталось только перелить всю эту жижу в пятилитровую баклажку.",
+        "visual_description": "Зюзик переливает готовую смесь в большую пятилитровую баклажку.",
+        "action": "Перевод смеси в емкость для брожения.",
+        "location": "Кухня или мойка",
+        "camera": "Средний план, вид на процесс переливания.",
+        "mood": "Завершающий этап",
+        "image_prompt": "Medium shot of Zyuzyk pouring a ready-to-ferment mixture from a container into a clean large five-liter plastic bottle on a kitchen sink, wearing casual clothes like a hoodie or flannel shirt, kitchen background with scattered items, bright slightly rough 2D animation style, final stage mood, clear continuity from previous scene where yeast was added and mixed, dynamic pouring action, overhead angle focusing on the liquid transfer process.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Баклажка чистая; смесь готова к брожению."
+      },
+      {
+        "shot_id": "shot_010",
+        "start_seconds": 60.8,
+        "end_seconds": 69.18,
+        "duration_seconds": 8.38,
+        "phrase_indices": [
+          15,
+          16
+        ],
+        "narration_segment": "Натянуть резиновую перчатку на горлышко и продырявить её разок и голкой. Положи эту тему в тёмное место и жди дня три.",
+        "visual_description": "Зюзик натягивает перчатку на горлышко банки и делает проколы шилом/голой иглой.",
+        "action": "Подготовка банки к брожению: перчатка с дырками.",
+        "location": "Кухня",
+        "camera": "Макро или средний план горлышка банки.",
+        "mood": "Инструктивный, немного грязный",
+        "image_prompt": "Close-up shot of Zyuzyk stretching a rubber glove over the neck of a glass jar and poking it with holes using a thorn or bare needle, medium close-up on the jar's neck, messy kitchen background with scattered items, dim instructional lighting with slight grime texture, bright 2D animation style with slightly rough edges, continuity showing the elastic glove being fitted onto the clean jar which previously received the mixture transfer, action focused on preparing the seal for fermentation.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Перчатка эластичная; банка стоит на столе."
+      },
+      {
+        "shot_id": "shot_011",
+        "start_seconds": 69.18,
+        "end_seconds": 76.62,
+        "duration_seconds": 7.44,
+        "phrase_indices": [
+          17,
+          18
+        ],
+        "narration_segment": "Когда брага будет готова, она не должна быть сладкой, вкус должен быть горьким, как пятка твоей дохлой мамки.",
+        "visual_description": "Зюзик показывает готовую банку с перчаткой и делает гримасу при мысли о вкусе.",
+        "action": "Ожидание брожения; описание горького вкуса.",
+        "location": "Тёмный угол кухни",
+        "camera": "Средний план, Зюзик смотрит на банку.",
+        "mood": "Жаркое, с иронией",
+        "image_prompt": "Medium shot of a character named Zyuzyk in a dark kitchen corner, wearing casual clothes like a hoodie or flannel shirt. He is holding a glass jar with a latex glove stretched over the opening, secured in place as per continuity from the previous shot where holes were poked into it. Zyuzyk stares intently at the jar, making a grimace on his face to express the thought of a bitter taste compared to a sore heel. The lighting is dim and moody with warm, ironic tones highlighting the character's expression. The style is bright yet slightly rough 2D animation with visible line work and cel-shaded textures. The composition focuses on the medium shot capturing both the character's reaction and the jar in his hands, emphasizing the brewing process against a cluttered background of scattered kitchen items.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Банка стоит в тёмном месте; перчатка на месте."
+      },
+      {
+        "shot_id": "shot_012",
+        "start_seconds": 76.62,
+        "end_seconds": 81.39,
+        "duration_seconds": 4.77,
+        "phrase_indices": [
+          19
+        ],
+        "narration_segment": "В следующем видео я расскажу, как превратить эту жижу в нормальное бухло.",
+        "visual_description": "Зюзик машет рукой, указывая на экран следующего видео.",
+        "action": "Переход к следующей части: превращение браги в алкоголь.",
+        "location": "Кухня",
+        "camera": "Полный план Зюзика.",
+        "mood": "Открытый финал",
+        "image_prompt": "Full shot of Zyuzyk wearing a casual hoodie, standing in a simple kitchen with scattered items on the background. He waves his hand to point at an off-screen monitor displaying the next video segment. The scene is bright and features a slightly rough 2D animation style. Composition centers on Zyuzyk's open gesture indicating transition to the next part of brewing alcohol into spirit, maintaining visual continuity with the previous shot where he was tasting fermented brew in the same kitchen setting.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Зюзик одет так же; фон тот же."
+      },
+      {
+        "shot_id": "shot_013",
+        "start_seconds": 81.39,
+        "end_seconds": 85.124,
+        "duration_seconds": 3.734,
+        "phrase_indices": [
+          20
+        ],
+        "narration_segment": "Подписывайся на канал, чтобы не проебать новые серии!",
+        "visual_description": "Зюзик жестикулирует, призывая подписаться на канал.",
+        "action": "Призыв к действию: подписывайтесь!",
+        "location": "Кухня",
+        "camera": "Близкий план, динамичная поза.",
+        "mood": "Энергичный",
+        "image_prompt": "Close-up shot of a vibrant, slightly rough-edged 2D animated character named Zyuzik wearing a casual hoodie, standing energetically in a cluttered kitchen with scattered items on the countertops. Zyuzik is gesturing enthusiastically with one hand raised to urge viewers to subscribe, displaying an expressive and dynamic pose that conveys high energy. The lighting is bright and cartoonish, emphasizing the colorful textures of the everyday kitchen environment and the character's clothing. The composition focuses tightly on the upper body of Zyuzik against the busy background, maintaining visual continuity with the previous scene where he was also in this kitchen setting but capturing a new moment of active engagement rather than just pointing to an ad.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Зюзик в той же одежде; фон соответствует предыдущим кадрам."
+      }
+    ]
+  },
+  "generated_images": {
+    "shot_001": {
+      "status": "completed",
+      "path": "images/shot_001.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Medium shot of Zyuzik sitting at a cluttered kitchen table with a plain background, wearing a casual hoodie in a bright and slightly rough 2D animation style. He holds an empty bottle on the table, looking at it sadly first, then shifts his gaze directly to the camera with a cunning smile. On the table, scattered sugar and the empty bottle are visible. The lighting is warm and even, highlighting the character's expressive face. Static camera angle focused on the character breaking the fourth wall, creating an ironic and intriguing mood."
+    },
+    "shot_002": {
+      "status": "completed",
+      "path": "images/shot_002.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Top-down flat lay shot of a wooden kitchen table, close-up focusing on three specific ingredients arranged neatly: a glass jar of active dry yeast, a bag of white granulated sugar, and a clear mug filled with water. The packaging labels for the yeast and sugar are visible and legible, indicating the recipe proportions of 1 kilogram of sugar to 4 liters of water and 20 grams of yeast. A character named Zyuzyk, wearing a casual hoodie, is partially visible in the lower frame with his hands resting near the ingredients or slightly holding them, maintaining continuity with his previous appearance. The background is a simple, cluttered kitchen or garage setting with scattered items, rendered in a bright, slightly rough 2D animation style with soft, even lighting suitable for an informative mood."
+    },
+    "shot_003": {
+      "status": "completed",
+      "path": "images/shot_003.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up of Zyuzik, a character in a casual hoodie or flannel shirt, sitting at the same wooden table with three ingredient containers (yeast, sugar, and a glass of water) visible in the blurred background. He holds up a smartphone displaying an open calculator app with a smug, sarcastic smirk on his face, gesturing slightly as if saying it's effortless. The scene is lit with bright, even studio lighting typical of 2D animation, creating a clean but slightly rough-edged aesthetic. Composition centers on Zyuzik's upper body and the phone screen against a simple kitchen backdrop scattered with everyday items. High-quality 2D animated style, vibrant colors, expressive character design, shallow depth of field focusing on the character and phone while keeping the ingredients softly in focus."
+    },
+    "shot_004": {
+      "status": "completed",
+      "path": "images/shot_004.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Medium shot from a high angle looking down at a stove, Zyzik wearing a casual hoodie pouring water into an aluminum pot and placing it on the burner, kitchen setting with scattered everyday items in the background, bright slightly rough 2D animation style, clear visual continuity showing the same pot and water as previous scenes, warm overhead lighting highlighting the cooking action, dynamic composition focusing on the hand movement and the pot."
+    },
+    "shot_005": {
+      "status": "completed",
+      "path": "images/shot_005.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up shot of a stainless steel pot on a stovetop containing steaming hot water with Zyzik's hands vigorously stirring granulated sugar until it dissolves completely. The character wears a casual oversized hoodie and work gloves stained with flour. The scene is set in a messy kitchen background with scattered utensils, featuring bright warm lighting that highlights the steam rising from the liquid. Dynamic composition emphasizing the swirling motion of the spoon and the texture of the dissolving sugar, rendered in a vibrant slightly rough 2D animation style consistent with a compact storyboard sequence."
+    },
+    "shot_006": {
+      "status": "completed",
+      "path": "images/shot_006.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "A bright, slightly rough 2D animation style medium shot focusing on a pot on a stove in a simple kitchen with scattered items around. The character Zyuzik, wearing casual clothes like a hoodie or flannel shirt, is carefully pouring the remaining water into the pot where sugar has already completely dissolved. The water level inside the pot is visibly rising. Soft, natural kitchen lighting illuminates the scene without dramatic shadows, creating a relaxed and unhurried mood. The composition centers on the pot and Zyuzik's action of adding water, maintaining visual continuity with the previous shot while depicting this new step in the process."
+    },
+    "shot_007": {
+      "status": "completed",
+      "path": "images/shot_007.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Medium shot of Zyuzik in a casual flannel shirt standing in a cluttered kitchen with scattered items on the counter, holding a bowl of fresh fruit puree made from pears or plums and pouring it into a mixing pot; his hands are visible as he adds the mixture to enhance the fruity notes of the blend, natural bright lighting illuminating the fresh texture of the puree and Zyuzik's cheerful creative expression, 2D animation style with slightly rough textures and vibrant colors, focused composition on the action of pouring against the busy kitchen background."
+    },
+    "shot_008": {
+      "status": "completed",
+      "path": "images/shot_008.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up shot of a large metal mixing bowl on a cluttered kitchen counter, thick sweet batter filling the bowl with a smooth, homogeneous texture, a spoon actively stirring and folding vibrant yellow yeast into the mixture creating dynamic swirls and bubbles, Zyzik wearing a casual flannel shirt leaning over the bowl to vigorously mix the ingredients, bright warm kitchen lighting reflecting off the wet batter and metal surface, shallow depth of field keeping the bowl and action sharp while the background of scattered kitchen utensils is softly blurred, vibrant 2D animation style with bold outlines and saturated colors, dynamic composition emphasizing the mixing motion, energetic atmosphere."
+    },
+    "shot_009": {
+      "status": "completed",
+      "path": "images/shot_009.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Medium shot of Zyuzyk pouring a ready-to-ferment mixture from a container into a clean large five-liter plastic bottle on a kitchen sink, wearing casual clothes like a hoodie or flannel shirt, kitchen background with scattered items, bright slightly rough 2D animation style, final stage mood, clear continuity from previous scene where yeast was added and mixed, dynamic pouring action, overhead angle focusing on the liquid transfer process."
+    },
+    "shot_010": {
+      "status": "completed",
+      "path": "images/shot_010.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up shot of Zyuzyk stretching a rubber glove over the neck of a glass jar and poking it with holes using a thorn or bare needle, medium close-up on the jar's neck, messy kitchen background with scattered items, dim instructional lighting with slight grime texture, bright 2D animation style with slightly rough edges, continuity showing the elastic glove being fitted onto the clean jar which previously received the mixture transfer, action focused on preparing the seal for fermentation."
+    },
+    "shot_011": {
+      "status": "completed",
+      "path": "images/shot_011.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Medium shot of a character named Zyuzyk in a dark kitchen corner, wearing casual clothes like a hoodie or flannel shirt. He is holding a glass jar with a latex glove stretched over the opening, secured in place as per continuity from the previous shot where holes were poked into it. Zyuzyk stares intently at the jar, making a grimace on his face to express the thought of a bitter taste compared to a sore heel. The lighting is dim and moody with warm, ironic tones highlighting the character's expression. The style is bright yet slightly rough 2D animation with visible line work and cel-shaded textures. The composition focuses on the medium shot capturing both the character's reaction and the jar in his hands, emphasizing the brewing process against a cluttered background of scattered kitchen items."
+    },
+    "shot_012": {
+      "status": "completed",
+      "path": "images/shot_012.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Full shot of Zyuzyk wearing a casual hoodie, standing in a simple kitchen with scattered items on the background. He waves his hand to point at an off-screen monitor displaying the next video segment. The scene is bright and features a slightly rough 2D animation style. Composition centers on Zyuzyk's open gesture indicating transition to the next part of brewing alcohol into spirit, maintaining visual continuity with the previous shot where he was tasting fermented brew in the same kitchen setting."
+    },
+    "shot_013": {
+      "status": "completed",
+      "path": "images/shot_013.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up shot of a vibrant, slightly rough-edged 2D animated character named Zyuzik wearing a casual hoodie, standing energetically in a cluttered kitchen with scattered items on the countertops. Zyuzik is gesturing enthusiastically with one hand raised to urge viewers to subscribe, displaying an expressive and dynamic pose that conveys high energy. The lighting is bright and cartoonish, emphasizing the colorful textures of the everyday kitchen environment and the character's clothing. The composition focuses tightly on the upper body of Zyuzik against the busy background, maintaining visual continuity with the previous scene where he was also in this kitchen setting but capturing a new moment of active engagement rather than just pointing to an ad."
+    }
+  }
+}
