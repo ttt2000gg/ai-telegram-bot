@@ -8,12 +8,33 @@ from pathlib import Path
 import httpx
 import yaml
 
-
 ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = ROOT.parent
 CONFIG_PATH = ROOT / "config.yaml"
-
 DEFAULT_PROJECT = ROOT / "projects" / "20261024_100955"
+def resolve_reference_path(raw_path):
+    path = Path(raw_path).expanduser()
 
+    # Сначала используем указанный путь, если он существует.
+    if path.is_file():
+        return path.resolve()
+
+    # Если в JSON сохранился старый абсолютный путь
+    # с другого компьютера, проверяем файл рядом с main.py.
+    candidates = [
+        ROOT / path.name,
+        PROJECT_ROOT / path.name,
+    ]
+
+    for candidate in candidates:
+        if candidate.is_file():
+            return candidate.resolve()
+
+    tried = "\n".join(str(p) for p in candidates)
+    raise FileNotFoundError(
+        f"Не найден файл референса: {raw_path}\n"
+        f"Дополнительно проверены:\n{tried}"
+    )
 NODES = {
     "save": "461",
     "reference": "470",
@@ -125,14 +146,17 @@ def load_workflow(config):
     workflow_path = Path(
         comfy.get(
             "workflow_path",
-            "~/qwen_imgtoimg_api.json",
+            "workflows/qwen_imgtoimg_api.json",
         )
     ).expanduser()
+
+    if not workflow_path.is_absolute():
+        workflow_path = PROJECT_ROOT / workflow_path
 
     if not workflow_path.is_file():
         raise FileNotFoundError(
             f"Не найден ComfyUI API-workflow:\n{workflow_path}\n"
-            "Укажи правильный путь в config.yaml."
+            "Проверь comfyui.workflow_path в config.yaml."
         )
 
     workflow = load_json(workflow_path)
@@ -146,15 +170,8 @@ def load_workflow(config):
 
     return workflow
 
-
 def upload_image(client, image_path):
-    image_path = Path(image_path).expanduser()
-
-    if not image_path.is_file():
-        raise FileNotFoundError(
-            f"Файл референса не найден: {image_path}"
-        )
-
+    image_path = resolve_reference_path(image_path)
     mime = mimetypes.guess_type(image_path.name)[0] or "image/png"
 
     with image_path.open("rb") as f:

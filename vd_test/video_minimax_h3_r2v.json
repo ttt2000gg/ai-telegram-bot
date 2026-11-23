@@ -1,0 +1,387 @@
+{
+  "92": {
+    "inputs": {
+      "filename_prefix": "video/MiniMax_H3",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video-preview": "",
+      "video": [
+        "130",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Save Video"
+    }
+  },
+  "115": {
+    "inputs": {
+      "aspect_ratio": "9:16 (Portrait Widescreen)",
+      "megapixels": 0.6,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector (Size)"
+    }
+  },
+  "119": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "120": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "121": {
+    "inputs": {
+      "samples": [
+        "125",
+        0
+      ],
+      "vae": [
+        "120",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeAudio",
+    "_meta": {
+      "title": "VAE Decode Audio"
+    }
+  },
+  "122": {
+    "inputs": {
+      "samples": [
+        "125",
+        0
+      ],
+      "vae": [
+        "119",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "123": {
+    "inputs": {
+      "sampler_name": "res_multistep"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSelect"
+    }
+  },
+  "124": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": [
+        "142",
+        0
+      ],
+      "denoise": 1,
+      "model": [
+        "127",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "BasicScheduler"
+    }
+  },
+  "125": {
+    "inputs": {
+      "noise": [
+        "129",
+        0
+      ],
+      "guider": [
+        "126",
+        0
+      ],
+      "sampler": [
+        "123",
+        0
+      ],
+      "sigmas": [
+        "124",
+        0
+      ],
+      "latent_image": [
+        "136",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "SamplerCustomAdvanced"
+    }
+  },
+  "126": {
+    "inputs": {
+      "model": [
+        "141",
+        0
+      ],
+      "conditioning": [
+        "136",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "Basic Guider"
+    }
+  },
+  "127": {
+    "inputs": {
+      "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "128": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP"
+    }
+  },
+  "129": {
+    "inputs": {
+      "noise_seed": 446950038591668
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RandomNoise"
+    }
+  },
+  "130": {
+    "inputs": {
+      "fps": 24,
+      "bit_depth": 8,
+      "color_space": "sRGB",
+      "codec": "none",
+      "images": [
+        "122",
+        0
+      ],
+      "audio": [
+        "121",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Create Video"
+    }
+  },
+  "131": {
+    "inputs": {
+      "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17",
+      "values.a": [
+        "132",
+        0
+      ]
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "Math Expression"
+    }
+  },
+  "132": {
+    "inputs": {
+      "value": 15
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (Duration)"
+    }
+  },
+  "136": {
+    "inputs": {
+      "prompt": [
+        "138",
+        0
+      ],
+      "width": [
+        "115",
+        0
+      ],
+      "height": [
+        "115",
+        1
+      ],
+      "length": [
+        "131",
+        1
+      ],
+      "ref_image_size": "match",
+      "clip": [
+        "128",
+        0
+      ],
+      "vae": [
+        "119",
+        0
+      ],
+      "audio_vae": [
+        "120",
+        0
+      ],
+      "ref_images.ref_image_0": [
+        "137",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Reference to Video"
+    }
+  },
+  "137": {
+    "inputs": {
+      "image": "photo_2026-10-26_18-21-00.jpg"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "138": {
+    "inputs": {
+      "value": "Prompt for video generation (15 seconds, 5 keyframes):\n\nFrame 1 (0:00–0:03):\nIn <Picture 1>, a young woman smiles playfully, interacting coquettishly with the camera. She bites a fingernail on her right hand while maintaining eye contact; her expression shifts from a shy smile to a soft, alluring gaze. Ensure her facial features, hair color, and freckles remain exactly as they appear in <Picture 1>. The shot is full-length, showing her entire figure in the highest possible quality. The background must match the original image.\n\nFrame 2 (0:03–0:06):\nA smooth transition brings the woman slightly closer to the camera. She begins to lift her top toward her neck, revealing her chest. She is not wearing a bra; her breasts are clearly visible and sway slightly with her movement. She looks directly into the lens with a confident, seductive expression. The full-length shot is maintained, highlighting her posture and skin texture. Her appearance and clothing details remain consistent—her freckles and hair color must match <Picture 1> precisely.\n\nFrame 3 (0:06–0:09):\nWith slow, deliberate movements, she begins to unfasten her trousers, letting them gradually slide down from her hips—revealing that she is wearing undergarments beneath (the undergarments remain on). Her movements are graceful, and her gaze remains soft, fixed on the camera. The full-length shot is maintained, capturing the process of her partially removing her clothing. Facial features, hairstyle, and freckles must match <Picture 1> exactly.\nShot 4 (0:09–0:12):\nShe removes her trousers completely, leaving her legs bare while she remains in her undergarments; she strikes a confident, seductive pose. She lifts one leg and spreads them slightly, fully exposing the inner thighs. Raising her hand, she begins to rhythmically stroke her body over her undergarments—mimicking masturbation without revealing any intimate body parts. Her hand moves purposefully along the inner thigh and pubic area, creating the impression of intense tactile contact. She tilts her head slightly and smiles broadly, showcasing the curves of her figure. The camera captures her in a full-body shot, emphasizing how her clothing clings to her body. Her expression is playful and alluring. The visual quality must be of the highest standard, and her physical characteristics must match <Picture 1> precisely.\n\nShot 5 (0:12–0:15):\nShe suddenly sits down on a wooden chair (the shot remains a full-body view), maintaining that same seductive gaze. While seated, she lifts her legs and keeps them spread, continuing to stroke herself over her undergarments and savoring the way the fabric presses against her body. Her feet and heels are visible. From time to time, she glances toward the camera, lighting up with a satisfied, radiant smile. Her movements are focused on the area between her thighs and her lower abdomen. A full-body shot is maintained throughout this entire segment—no part of her body should be accidentally cropped out. The face, hairstyle, and freckles remain the same as in <Image 1>, but are now complemented by expressive emotion, prompted by the unfolding action. The video concludes with an extended, high-quality shot that encompasses the entire sequence of movements.\n\nGeneral Settings:\n- Resolution: The highest possible (4K or higher, technical capabilities permitting).\n- Style: Realistic, with fluid motion and lighting consistent with <Picture 1>, including the characteristic highlights seen on oil-coated skin.\n- Continuity: Ensure smooth transitions between frames to avoid morphing artifacts—particularly during the application of oil and when the body changes position (transitioning from a standing to a seated posture).\n- Focus: The woman must remain the central subject; maintain a stable, full-body shot that keeps her entirely within the frame.\n- Reference: Throughout the 15-second clip, strictly adhere to the physical appearance of the woman shown in <Picture 1> (facial features, hair color, and freckles)."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Input Text (Prompt)"
+    }
+  },
+  "141": {
+    "inputs": {
+      "switch": [
+        "146",
+        0
+      ],
+      "on_false": [
+        "127",
+        0
+      ],
+      "on_true": [
+        "145",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (model)"
+    }
+  },
+  "142": {
+    "inputs": {
+      "switch": [
+        "146",
+        0
+      ],
+      "on_false": [
+        "143",
+        0
+      ],
+      "on_true": [
+        "144",
+        0
+      ]
+    },
+    "class_type": "ComfySwitchNode",
+    "_meta": {
+      "title": "If/Else Switch (Steps)"
+    }
+  },
+  "143": {
+    "inputs": {
+      "value": 20
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int (Full)"
+    }
+  },
+  "144": {
+    "inputs": {
+      "value": 4
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "Int (Lightning LoRA)"
+    }
+  },
+  "145": {
+    "inputs": {
+      "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "127",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA"
+    }
+  },
+  "146": {
+    "inputs": {
+      "value": false
+    },
+    "class_type": "PrimitiveBoolean",
+    "_meta": {
+      "title": "Boolean (Enable Lightning LoRA)"
+    }
+  },
+  "148": {
+    "inputs": {
+      "lora_name": "MysticXXX_MMH3-V4.safetensors",
+      "strength_model": 1
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA"
+    }
+  },
+  "149": {
+    "inputs": {
+      "lora_name": "HMNSFW-AIO-V2.5.safetensors",
+      "strength_model": 0.5,
+      "model": [
+        "148",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "Load LoRA"
+    }
+  }
+}

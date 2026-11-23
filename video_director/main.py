@@ -11,15 +11,6 @@ ROOT = Path(__file__).resolve().parent
 CONFIG_PATH = ROOT / "config.yaml"
 ALIGNMENT_PATH = ROOT / "alignment_output" / "alignment.json"
 
-REFERENCE_ROLES = {
-    "1": "Главный персонаж",
-    "2": "Второй персонаж",
-    "3": "Локация или окружение",
-    "4": "Одежда или предмет",
-    "5": "Визуальный стиль или композиция",
-    "6": "Другое",
-}
-
 
 # Модель возвращает только план кадров, без промптов и таймингов.
 class ShotPlan(BaseModel):
@@ -162,99 +153,59 @@ def resolve_audio_path(alignment):
 
 
 def read_references(config):
+    """Загружает один фиксированный референс персонажа из config.yaml."""
     reference_config = config.get("references", {})
-    max_count = min(int(reference_config.get("max_count", 2)), 2)
-    extensions = {
-        ext.lower()
-        for ext in reference_config.get(
-            "allowed_extensions",
-            [".png", ".jpg", ".jpeg", ".webp"],
+    raw_path = reference_config.get("character_image")
+
+    if not raw_path:
+        raise ValueError(
+            "В config.yaml не указан references.character_image"
         )
-    }
 
-    print(f"\nМожно добавить от 0 до {max_count} референсов.")
-    print("Референсы — это входные изображения для сохранения внешности")
-    print("персонажей или заданного визуального стиля.")
+    path = Path(raw_path).expanduser()
 
-    while True:
-        try:
-            count = int(input("Количество референсов: ").strip())
-            if 0 <= count <= max_count:
-                break
-        except ValueError:
-            pass
+    if not path.is_absolute():
+        path = ROOT / path
 
-        print(f"Введи число от 0 до {max_count}.")
+    try:
+        path = path.resolve(strict=True)
+    except (FileNotFoundError, OSError, RuntimeError):
+        raise FileNotFoundError(
+            f"Референс персонажа не найден: {path}"
+        ) from None
 
-    references = []
+    if not path.is_file():
+        raise ValueError(f"Путь к референсу не является файлом: {path}")
 
-    for index in range(1, count + 1):
-        while True:
-            raw_path = input(
-                f"\nПуть к референсу {index}: "
-            ).strip().strip('"').strip("'")
+    if path.suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp"}:
+        raise ValueError(
+            "Референс должен иметь формат PNG, JPG, JPEG или WEBP."
+        )
 
-            path = Path(raw_path).expanduser()
-
-            if not path.is_file():
-                print("Файл не найден.")
-                continue
-
-            if path.suffix.lower() not in extensions:
-                print(
-                    "Неподдерживаемый формат. Разрешены: "
-                    + ", ".join(sorted(extensions))
-                )
-                continue
-
-            path = path.resolve()
-            break
-
-        print("\nНазначение референса:")
-        for key, role in REFERENCE_ROLES.items():
-            print(f"{key}. {role}")
-
-        while True:
-            role_key = input("Выбери номер: ").strip()
-            if role_key in REFERENCE_ROLES:
-                break
-            print("Нет такого варианта.")
-
-        note = input("Дополнительное пояснение (или Enter): ").strip()
-
-        references.append({
-            "index": index,
-            "path": str(path),
-            "role": REFERENCE_ROLES[role_key],
-            "note": note,
-        })
-
-    return references
+    return [{
+        "index": 1,
+        "path": str(path),
+        "role": "Персонаж",
+        "note": "",
+    }]
 
 
 def build_reference_context(references, selected_indices=None):
-    if selected_indices is None:
-        selected = references
-    else:
-        selected_set = set(selected_indices)
-        selected = [
-            ref for ref in references if ref["index"] in selected_set
-        ]
+    """Описывает единственный референс персонажа и его выбор для кадра."""
+    if not references:
+        return "Референс персонажа не задан."
 
-    if not selected:
-        return "Для этого кадра отдельные референсы не выбраны."
-
-    lines = []
-
-    for ref in selected:
-        line = (
-            f"Референс {ref['index']}: роль — {ref['role']}."
+    if selected_indices is not None and 1 not in selected_indices:
+        return (
+            "Референс персонажа для этого кадра НЕ используется. "
+            "Не добавляй персонажа только ради референса."
         )
-        if ref.get("note"):
-            line += f" Пояснение: {ref['note']}"
-        lines.append(line)
 
-    return "\n".join(lines)
+    return (
+        "Референс 1 — изображение персонажа. "
+        "Используй его для сохранения идентичности персонажа, "
+        "если он выбран для данного кадра."
+    )
 
 
 def ollama_chat(config, messages, response_format=None):
@@ -267,6 +218,7 @@ def ollama_chat(config, messages, response_format=None):
         "options": {
             "temperature": settings.get("temperature", 0.7),
             "num_predict": settings.get("num_predict", 4096),
+            "num_ctx": settings.get("num_ctx", 8192),
         },
     }
 
@@ -327,9 +279,29 @@ continuity_notes — максимум одно короткое предложе
 Не добавляй субтитры, надписи или водяные знаки в будущие изображения,
 если этого прямо не требует содержание.
 
-Референсы используются для внешности персонажей, предметов и стиля.
 Сохраняй визуальную непрерывность. Не меняй одежду и внешность
-персонажей без причины.
+персонажа без причины.
+
+РЕФЕРЕНС ПЕРСОНАЖА
+
+Доступен ровно один референс:
+- Референс 1 — изображение персонажа.
+
+Ты самостоятельно решаешь для каждого кадра, использовать ли
+этот референс.
+
+Правила:
+- Если персонаж с референса должен быть виден в кадре и его
+  внешность должна быть сохранена, укажи reference_images: [1].
+- Если персонажа с референса в кадре нет, укажи reference_images: [].
+- Не добавляй персонажа в сцену только ради использования референса.
+- Не используй референс автоматически во всех кадрах.
+- Для кадров с окружением, предметами, пейзажами или деталями,
+  где персонаж не виден, выбирай пустой список.
+- Никаких других номеров референсов не существует.
+
+reference_images — это список, содержащий только число 1
+или являющийся пустым списком.
 
 Верни JSON строго по заданной схеме.
 """
@@ -348,9 +320,8 @@ continuity_notes — максимум одно короткое предложе
         ),
     }
 
-    # Изображения не отправляем на этапе общего планирования.
-    # Референсы передаются отдельно для каждого кадра.
-
+    # Изображение не отправляем на этапе общего планирования:
+    # выбор основывается на тексте озвучки и описании кадров.
     print("\nЭтап 1/2: Qwen создаёт общий план кадров...")
 
     content = ollama_chat(
@@ -387,17 +358,19 @@ continuity_notes — максимум одно короткое предложе
                 f"{shot.shot_id}: фразы кадра должны идти подряд."
             )
 
-        if len(set(shot.reference_images)) != len(shot.reference_images):
-            shot.reference_images = list(dict.fromkeys(shot.reference_images))
+        # Убираем дубликаты, сохраняя порядок.
+        shot.reference_images = list(dict.fromkeys(shot.reference_images))
 
         invalid = [
             index for index in shot.reference_images
-            if index < 1 or index > len(references)
+            if index != 1
         ]
         if invalid:
             raise ValueError(
-                f"{shot.shot_id}: неизвестные номера референсов: {invalid}"
+                f"{shot.shot_id}: допустим только референс персонажа №1; "
+                f"получены недопустимые номера: {invalid}"
             )
+
     for index, shot in enumerate(plan.shots, start=1):
         shot.shot_id = f"shot_{index:03d}"
 
@@ -501,8 +474,6 @@ def generate_one_image_prompt(
     config,
     previous_shot=None,
 ):
-    settings = config["llm"]
-
     system_prompt = """
 Ты — специалист по созданию качественных промптов для Qwen-Image-2.1.
 
@@ -517,10 +488,13 @@ def generate_one_image_prompt(
 Сохраняй единый стиль всего видео. Если указан предыдущий кадр,
 учитывай его только для визуальной непрерывности, не копируя сцену.
 
-Если приложены референсы, используй только те, которые перечислены
-в контексте этого кадра. Не пытайся описывать лицо персонажа заново,
-если его внешность задаётся референсом. Опиши сцену, действие,
-позу, одежду при необходимости, освещение и композицию.
+Если приложен референс персонажа, используй его для сохранения
+идентичности персонажа в кадре. Не пытайся заново придумывать
+черты лица или внешность. Опиши сцену, действие, позу, одежду
+при необходимости, освещение и композицию.
+
+Если референс не приложен, не утверждай, что внешний вид персонажа
+точно задан референсом. Следуй описанию кадра и общей визуальной стилистике.
 
 Не упоминай секунды, длительность, таймкоды, номера фраз,
 названия файлов или инструкции по монтажу.
@@ -692,6 +666,7 @@ def main():
         print("Введи 1 или 2.")
 
     references = read_references(config)
+    print(f"Референс персонажа: {references[0]['path']}")
 
     plan = create_storyboard_plan(
         alignment=alignment,

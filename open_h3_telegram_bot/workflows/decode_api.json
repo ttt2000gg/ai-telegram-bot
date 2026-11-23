@@ -1,0 +1,79 @@
+{
+  "2": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "3": {
+    "inputs": {
+      "latent_file": "(newest)"
+    },
+    "class_type": "OpenH3LoadRefinedLatent"
+  },
+  "4": {
+    "inputs": {
+      "vae_name": "fast_h3_vae_noncausal_24l.safetensors",
+      "keep_loaded": false,
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "OpenH3RegenFastVAEDecode"
+  },
+  "5": {
+    "inputs": {
+      "frame_count": [
+        "3",
+        1
+      ],
+      "crop": "auto (1088 -> 1080, 2176 -> 2160)",
+      "images": [
+        "4",
+        0
+      ],
+      "audio": [
+        "3",
+        2
+      ]
+    },
+    "class_type": "OpenH3RegenFinish"
+  },
+  "6": {
+    "inputs": {
+      "fps": 24,
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "chroma_subsampling": "auto",
+      "codec": "none",
+      "images": [
+        "5",
+        0
+      ],
+      "audio": [
+        "5",
+        1
+      ]
+    },
+    "class_type": "CreateVideo"
+  },
+  "7": {
+    "inputs": {
+      "filename_prefix": "video/open_h3_regen_2k",
+      "format": "auto",
+      "format.codec": "auto",
+      "codec": "auto",
+      "video-preview": "",
+      "video": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "SaveVideo"
+  }
+}

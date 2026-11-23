@@ -37,7 +37,7 @@ def main():
         args.model,
         device="cpu",
         compute_type="int8",
-        local_files_only=True,
+        local_files_only=False,
     )
 
     segments, info = model.transcribe(
@@ -86,29 +86,14 @@ def main():
         encoding="utf-8",
     )
 
-    def write_srt(records, text_key, path):
-        with path.open("w", encoding="utf-8") as f:
-            for i, item in enumerate(records, 1):
-                f.write(
-                    f"{i}\n"
-                    f"{srt_time(item['start'])} --> {srt_time(item['end'])}\n"
-                    f"{item[text_key].strip()}\n\n"
-                )
-
-    write_srt(word_records, "word", output_dir / "words.srt")
-    write_srt(phrase_records, "text", output_dir / "phrases.srt")
-    (output_dir / "transcript.txt").write_text(
-        result["text"] + "\n", encoding="utf-8"
-    )
 
     print(f"Язык: {info.language}")
     print(f"Длительность: {info.duration:.2f} сек.")
     print(f"Слов: {len(word_records)}")
     print(f"Фраз: {len(phrase_records)}")
     print(f"Результаты: {output_dir / 'alignment.json'}")
-    print(f"Субтитры слов: {output_dir / 'words.srt'}")
-    print(f"Субтитры фраз: {output_dir / 'phrases.srt'}")
-
 
 if __name__ == "__main__":
     main()
+
+

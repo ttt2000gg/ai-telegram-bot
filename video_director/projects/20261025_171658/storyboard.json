@@ -1,0 +1,282 @@
+{
+  "project_id": "20261025_171658",
+  "mode": "automatic",
+  "source": {
+    "alignment_file": "/home/t2g/ai-telegram-bot/video_director/alignment_output/alignment.json",
+    "audio_file": "/home/t2g/ai-telegram-bot/video_director/test.wav",
+    "language": "ru",
+    "duration_seconds": 68.685,
+    "phrase_count": 16,
+    "word_count": 173
+  },
+  "references": [
+    {
+      "index": 1,
+      "path": "/home/t2g/ai-telegram-bot/video_director/references/character.jpg",
+      "role": "Персонаж",
+      "note": ""
+    }
+  ],
+  "approved": true,
+  "prompt_generation": {
+    "method": "one_ollama_request_per_shot",
+    "completed": 10,
+    "total": 10
+  },
+  "storyboard": {
+    "title": "Режиссёрский план: Лапша-ресторан",
+    "concept": "Компактная раскадровка из 10 кадров, объединяющая связанные по смыслу фразы.",
+    "visual_style": "Экспрессивная анимация с элементами чёрного юмора и гротеска.",
+    "audio_duration_seconds": 68.685,
+    "shots": [
+      {
+        "shot_id": "shot_001",
+        "start_seconds": 0.0,
+        "end_seconds": 13.53,
+        "duration_seconds": 13.53,
+        "phrase_indices": [
+          1,
+          2
+        ],
+        "narration_segment": "Зарплаты закончилась до стипенди еще две недели, а жрать хочется так, будто ты три дня разгружал ваконы! Сегодня будем превращать обычные дошек в ресторанное блюдо, чтобы даже шеф-повар охуела твоей наглости!",
+        "visual_description": "Герой стоит перед пустым холодильником, затем камера быстро зумит на его решительное лицо.",
+        "action": "Озвучивание проблемы с деньгами и озвучка идеи превратить дешевую лапшу в ресторанное блюдо.",
+        "location": "Кухня / Холодильник",
+        "camera": "Средний план -> Крупный план лица (быстрый зум)",
+        "mood": "Ироничный, голодный, решительный",
+        "image_prompt": "An expressive animation style with elements of black humor and grotesque. Medium shot transitioning rapidly into an extreme close-up of the protagonist standing confidently in front of a completely empty refrigerator inside a modest kitchen. The character wears casual everyday clothing; facial expression is determined and resolute, conveying irony and hunger. Dramatic lighting highlights the emptiness of the fridge while casting shadows that emphasize the gritty atmosphere. The camera movement is a fast zoom towards the face to capture the decisive moment of inspiration. Background details include sparse kitchen items reinforcing the financial struggle. High contrast visual tone matching a consistent series style without referencing any external character sheet.",
+        "reference_images": [],
+        "continuity_notes": "Герой одет в повседневную одежду, фон кухни соответствует референсу 1."
+      },
+      {
+        "shot_id": "shot_002",
+        "start_seconds": 13.53,
+        "end_seconds": 20.93,
+        "duration_seconds": 7.4,
+        "phrase_indices": [
+          3
+        ],
+        "narration_segment": "Нам понадобится одна пачка до ширака, два яйца, кусок сыра и сосиска, которую ты нашел в холодильнике рядом с подозрительной сметаной.",
+        "visual_description": "На столе выкладываются ингредиенты: пачка лапши, яйца, кусок сыра и сосиска рядом с тубой подозрительной сметаны.",
+        "action": "Перечисление ингредиентов для блюда.",
+        "location": "Рабочая поверхность кухни",
+        "camera": "Плоский план (Flat lay) сверху на продукты",
+        "mood": "Бытовой, немного мрачный из-за контекста сметаны",
+        "image_prompt": "Top-down flat lay view of a cluttered kitchen countertop where ingredients are being laid out: a pack of instant noodles, two raw eggs, a slice of cheese, and a sausage placed next to a suspicious tub of sour cream. The scene is lit with cool, slightly dim overhead lighting that casts soft shadows, creating a mundane yet slightly ominous domestic atmosphere. The composition focuses entirely on the food items arranged in a casual, storytelling manner on the surface. The visual style is expressive animation featuring elements of black humor and grotesque, with high-contrast textures and vibrant but gritty colors suitable for an animated short film about cheap cooking hacks. No characters are present in the frame; the focus remains strictly on the objects and their implied narrative.",
+        "reference_images": [],
+        "continuity_notes": "Те же ингредиенты, что и в референсе 1 (если он показывает кухню), или новые элементы добавляются."
+      },
+      {
+        "shot_id": "shot_003",
+        "start_seconds": 20.93,
+        "end_seconds": 27.7,
+        "duration_seconds": 6.77,
+        "phrase_indices": [
+          4,
+          5
+        ],
+        "narration_segment": "Для начала кипятим воду и закидываем туда лапшу. Только не варь ее до состояния строительного герметика, ёпта!",
+        "visual_description": "Руки героя опускают лапшу в кипящую воду; затем на экране появляется визуальная метафора перепревшей лапши.",
+        "action": "Запуск варки лапши с предупреждением о пережаривании.",
+        "location": "Кухонная мойка / Котелок",
+        "camera": "Крупный план на котелок",
+        "mood": "Напряжённый, комичный (метафора клея)",
+        "image_prompt": "Extreme close-up of a cast-iron pot on a stovetop, filled with violently boiling water where spaghetti noodles are being dropped in by unseen hands. The pasta strands rapidly transition from fresh and firm to completely overcooked, mushy, and slimy, forming thick globs that resemble hardened construction sealant or glue. The water is turbulent and bubbling aggressively around the distorted dough. Lighting is harsh and dramatic with high contrast, casting deep shadows inside the pot to emphasize the grotesque texture of the melting noodles. The style is expressive animation with elements of black humor and gross-out grotesque details, featuring exaggerated physics where the pasta seems to sag and melt under its own weight. Composition focuses tightly on the interior of the pot with a shallow depth of field blurring the stove surface in the background, maintaining a tense yet comedic mood through the surreal transformation of food into inedible substance.",
+        "reference_images": [],
+        "continuity_notes": "Лапша в воде меняется от свежей к размокшей."
+      },
+      {
+        "shot_id": "shot_004",
+        "start_seconds": 27.7,
+        "end_seconds": 30.57,
+        "duration_seconds": 2.87,
+        "phrase_indices": [
+          6
+        ],
+        "narration_segment": "Нам нужна лапша, а не клей для обоев.",
+        "visual_description": "Герой срывает кусок лапши и держит его перед носом, демонстрируя её консистенцию.",
+        "action": "Акцент на том, что нужна именно лапша, а не строительный клей.",
+        "location": "Кухня",
+        "camera": "Макро-план на лапшу в руке героя",
+        "mood": "Уверенный, инструктивный",
+        "image_prompt": "Extreme close-up macro shot of a strand of spaghetti held delicately between two gloved hands against the backdrop of a stainless steel kitchen sink and bubbling boiling water. The noodle is lifted forward, filling the frame, showcasing its distinct texture and shape to emphasize that this is pasta, not wall adhesive. Dramatic, focused lighting highlights the surface details of the noodles while casting soft shadows in the background elements of the modern kitchen. Expressive animation style with elements of black humor and grotesque, slightly exaggerated proportions on the hands and food. The mood is confident and instructional, as if demonstrating a crucial cooking step. High contrast, vibrant colors for the pasta against the cool metallic tones of the kitchen environment. Composition centers entirely on the noodle in hand to drive the message home.",
+        "reference_images": [],
+        "continuity_notes": "Герой продолжает одет так же."
+      },
+      {
+        "shot_id": "shot_005",
+        "start_seconds": 30.57,
+        "end_seconds": 38.69,
+        "duration_seconds": 8.12,
+        "phrase_indices": [
+          7,
+          8
+        ],
+        "narration_segment": "Пока она готовится, нарезаем сосиску кружочками и обжариваем на сковородке. Если у тебя нет сосиски, можешь взять колбасу.",
+        "visual_description": "Сосиска кружочками жарится на сковороде; рядом лежит обычная колбаса как альтернатива.",
+        "action": "Обжарка сосиски с предложением заменить её на колбасу.",
+        "location": "Сковорода",
+        "camera": "Плоский план сверху на сковороду",
+        "mood": "Кулинарный процесс",
+        "image_prompt": "Top-down flat lay shot of a frying pan containing sliced sausages sizzling in oil, with a whole sausage cut into round slices arranged neatly inside. Next to the frying pan, resting on the stove surface, lies an ordinary piece of cooked sausage or a slice of cold cut as a visual alternative substitute. The scene is set in a kitchen environment viewed from directly above, emphasizing the cooking process and culinary details. Lighting is bright and even, highlighting the textures of the food and the metallic sheen of the pan. The artistic style is expressive animation with elements of black humor and grotesque exaggeration, utilizing bold lines and vibrant, slightly exaggerated colors to enhance the comedic tone of the food preparation. Composition focuses centrally on the frying pan while keeping the alternative sausage clearly visible nearby without introducing any characters.",
+        "reference_images": [],
+        "continuity_notes": "В кадре сосиска и, возможно, колба."
+      },
+      {
+        "shot_id": "shot_006",
+        "start_seconds": 38.69,
+        "end_seconds": 42.54,
+        "duration_seconds": 3.85,
+        "phrase_indices": [
+          9
+        ],
+        "narration_segment": "Если нет колбасы, поздравляю! У тебя сегодня веганский ресторан!",
+        "visual_description": "Герой с надеждой смотрит в пустую сковороду, где нет ни сосиски, ни колбасы.",
+        "action": "Пародийная реакция на отсутствие мяса и объявление о веганском ресторане.",
+        "location": "Кухня",
+        "camera": "Крупный план лица героя, затем отвод камеры в сторону пустой сковороды",
+        "mood": "Саркастичный, фальшиво-торжественный",
+        "image_prompt": "Expressive animation with elements of black humor and grotesque. A medium close-up shot transitioning to a slight pan toward an empty frying pan. The protagonist, a man with a comical expression of false hope and sarcasm, stares intently at the empty skillet which is starkly devoid of sausages or sausage slices. His face reflects a mix of disappointment and a forced celebration as if announcing a vegan restaurant. The kitchen background is slightly out of focus to emphasize the empty pan and the character's reaction. Lighting is dramatic with high contrast shadows highlighting the emptiness of the pan while casting a theatrical spotlight on the hero's exaggerated facial features. The style mimics bold 2D animation with thick outlines, vibrant but slightly off-colors to enhance the grotesque aesthetic, capturing a mood that is both mocking and ironically festive.",
+        "reference_images": [],
+        "continuity_notes": "Герой сохраняет внешность из референса 1."
+      },
+      {
+        "shot_id": "shot_007",
+        "start_seconds": 42.54,
+        "end_seconds": 47.22,
+        "duration_seconds": 4.68,
+        "phrase_indices": [
+          10
+        ],
+        "narration_segment": "Сливаем лишнюю воду с лапши, добавляем приправу, сосиску и два яйца.",
+        "visual_description": "Воду сливают через сито, в кастрюлю сыплют приправу, яйца и кусочки сосиски.",
+        "action": "Смешивание ингредиентов после варки лапши.",
+        "location": "Кухонная мойка / Кастрюля",
+        "camera": "Средний план, угол сверху вниз",
+        "mood": "Динамичный, процессный",
+        "image_prompt": "Top-down medium shot of a kitchen sink and pot, dynamic process scene. Fresh pasta noodles are being poured through a sieve to drain excess water into a large cooking pot below. Into the steaming pasta, a hand sprinkles seasoning powder, drops two whole eggs, and adds chunks of sausage. The ingredients mix together in the bubbling broth. Expressive animation style with elements of black humor and grotesque, vibrant colors, high contrast lighting emphasizing steam and textures, detailed food photography aesthetic without any human characters present.",
+        "reference_images": [],
+        "continuity_notes": "Лапша выглядит готовой."
+      },
+      {
+        "shot_id": "shot_008",
+        "start_seconds": 47.22,
+        "end_seconds": 51.31,
+        "duration_seconds": 4.09,
+        "phrase_indices": [
+          11
+        ],
+        "narration_segment": "Сочательно перемешиваем на слабом огне, пока яйца не приготовится.",
+        "visual_description": "Герой энергично перемешивает содержимое кастрюли деревянной ложкой на медленном огне.",
+        "action": "Перемешивание смеси до готовности яиц.",
+        "location": "Кастрюля",
+        "camera": "Крупный план процесса помешивания",
+        "mood": "Концентрированный, уютный (несмотря на юмор)",
+        "image_prompt": "Extreme close-up of a wooden spoon vigorously stirring a simmering pot on low heat, the mixture inside is beginning to turn as egg whites solidify around noodles and sausage pieces. The scene conveys a cozy yet humorous atmosphere with expressive animation style featuring grotesque exaggerations. Warm ambient lighting highlights the steam rising from the pot and the texture of the cooking food. Shallow depth of field keeps the focus tight on the stirring action and the changing consistency of the dish, maintaining visual continuity with the previous shot's kitchen setting without introducing a new character reference.",
+        "reference_images": [],
+        "continuity_notes": "Яйца начинают белеть."
+      },
+      {
+        "shot_id": "shot_009",
+        "start_seconds": 51.31,
+        "end_seconds": 58.11,
+        "duration_seconds": 6.8,
+        "phrase_indices": [
+          12,
+          13
+        ],
+        "narration_segment": "Сверху натираем сыр и накрываем крышкой на минуту. И вот мы обои перед тобой блюдо, которое стоит 300 НГ,",
+        "visual_description": "На блюдо натирают сыр, кладут крышку. Кадр плавно переходит к финальному блюду.",
+        "action": "Финальная стадия готовки: добавление сыра и ожидание.",
+        "location": "Кухня",
+        "camera": "Середний план, затем панорама на готовое блюдо",
+        "mood": "Завершающий, сатирический",
+        "image_prompt": "Medium shot transitioning to close-up of a round ceramic dish on a rustic kitchen counter, thick layer of grated yellow cheese being spread across the surface by hand, followed by placement of a transparent glass lid on top, steam gently rising from under the edges, warm dim overhead kitchen lighting casting soft shadows, shallow depth of field focusing sharply on the food while the background kitchen cabinets blur slightly, expressive animation style with exaggerated textures and grotesque humor elements, vibrant colors with high contrast between the golden cheese and dark plate, dynamic composition emphasizing the final cooking step, satirical mood conveyed through the absurdity of the dish presentation.",
+        "reference_images": [],
+        "continuity_notes": "Сыр покрывает поверхность блюда."
+      },
+      {
+        "shot_id": "shot_010",
+        "start_seconds": 58.11,
+        "end_seconds": 68.685,
+        "duration_seconds": 10.575,
+        "phrase_indices": [
+          14,
+          15,
+          16
+        ],
+        "narration_segment": "а выглядит так, будто его готовил повар, которому задолжал сам нишлен. Подписывайся, а то в следующей серии будем готовить омлет из того, что осталось в холодильнике после ядерной зимы!",
+        "visual_description": "Герой держит блюдо перед камерой с улыбкой; затем на фоне мигают тревожные свечения и пустые полки.",
+        "action": "Презентация блюда и переход к обзывательству подписчиков на следующую серию (ядерная зима).",
+        "location": "Кухня / Закадровое пространство",
+        "camera": "Крупный план героя с блюдом -> Экстремальный зум в пустоту или искажение цвета",
+        "mood": "Триумфальный переходящий в апокалиптический юмор",
+        "image_prompt": "A medium close-up shot of a charismatic chef hero standing confidently in a kitchen, holding a steaming plate directly towards the camera with a triumphant, slightly manic grin. The background initially shows a fully stocked, warm-toned kitchen counter before abruptly shifting to an extreme zoom-out effect that reveals empty, dust-mote-filled shelves and flickering ominous red emergency lights in the distance. The lighting transitions from inviting warm tones to cold, distorted apocalyptic hues, creating a stark contrast between the hero's celebration and the impending doom. The style is expressive animation with elements of black humor and grotesque exaggeration, featuring vibrant colors that suddenly desaturate into gritty textures at the edges of the frame. High detail on the chef's face and clothing, smooth motion lines on the zoom, cinematic composition focusing on the plate then pulling back to reveal the emptiness.",
+        "reference_images": [],
+        "continuity_notes": "Герой сохраняет одежду и черты лица из референса 1."
+      }
+    ]
+  },
+  "generated_images": {
+    "shot_001": {
+      "status": "completed",
+      "path": "images/shot_001.png",
+      "reference_images": [],
+      "prompt": "An expressive animation style with elements of black humor and grotesque. Medium shot transitioning rapidly into an extreme close-up of the protagonist standing confidently in front of a completely empty refrigerator inside a modest kitchen. The character wears casual everyday clothing; facial expression is determined and resolute, conveying irony and hunger. Dramatic lighting highlights the emptiness of the fridge while casting shadows that emphasize the gritty atmosphere. The camera movement is a fast zoom towards the face to capture the decisive moment of inspiration. Background details include sparse kitchen items reinforcing the financial struggle. High contrast visual tone matching a consistent series style without referencing any external character sheet."
+    },
+    "shot_002": {
+      "status": "completed",
+      "path": "images/shot_002.png",
+      "reference_images": [],
+      "prompt": "Top-down flat lay view of a cluttered kitchen countertop where ingredients are being laid out: a pack of instant noodles, two raw eggs, a slice of cheese, and a sausage placed next to a suspicious tub of sour cream. The scene is lit with cool, slightly dim overhead lighting that casts soft shadows, creating a mundane yet slightly ominous domestic atmosphere. The composition focuses entirely on the food items arranged in a casual, storytelling manner on the surface. The visual style is expressive animation featuring elements of black humor and grotesque, with high-contrast textures and vibrant but gritty colors suitable for an animated short film about cheap cooking hacks. No characters are present in the frame; the focus remains strictly on the objects and their implied narrative."
+    },
+    "shot_003": {
+      "status": "completed",
+      "path": "images/shot_003.png",
+      "reference_images": [],
+      "prompt": "Extreme close-up of a cast-iron pot on a stovetop, filled with violently boiling water where spaghetti noodles are being dropped in by unseen hands. The pasta strands rapidly transition from fresh and firm to completely overcooked, mushy, and slimy, forming thick globs that resemble hardened construction sealant or glue. The water is turbulent and bubbling aggressively around the distorted dough. Lighting is harsh and dramatic with high contrast, casting deep shadows inside the pot to emphasize the grotesque texture of the melting noodles. The style is expressive animation with elements of black humor and gross-out grotesque details, featuring exaggerated physics where the pasta seems to sag and melt under its own weight. Composition focuses tightly on the interior of the pot with a shallow depth of field blurring the stove surface in the background, maintaining a tense yet comedic mood through the surreal transformation of food into inedible substance."
+    },
+    "shot_004": {
+      "status": "completed",
+      "path": "images/shot_004.png",
+      "reference_images": [],
+      "prompt": "Extreme close-up macro shot of a strand of spaghetti held delicately between two gloved hands against the backdrop of a stainless steel kitchen sink and bubbling boiling water. The noodle is lifted forward, filling the frame, showcasing its distinct texture and shape to emphasize that this is pasta, not wall adhesive. Dramatic, focused lighting highlights the surface details of the noodles while casting soft shadows in the background elements of the modern kitchen. Expressive animation style with elements of black humor and grotesque, slightly exaggerated proportions on the hands and food. The mood is confident and instructional, as if demonstrating a crucial cooking step. High contrast, vibrant colors for the pasta against the cool metallic tones of the kitchen environment. Composition centers entirely on the noodle in hand to drive the message home."
+    },
+    "shot_005": {
+      "status": "completed",
+      "path": "images/shot_005.png",
+      "reference_images": [],
+      "prompt": "Top-down flat lay shot of a frying pan containing sliced sausages sizzling in oil, with a whole sausage cut into round slices arranged neatly inside. Next to the frying pan, resting on the stove surface, lies an ordinary piece of cooked sausage or a slice of cold cut as a visual alternative substitute. The scene is set in a kitchen environment viewed from directly above, emphasizing the cooking process and culinary details. Lighting is bright and even, highlighting the textures of the food and the metallic sheen of the pan. The artistic style is expressive animation with elements of black humor and grotesque exaggeration, utilizing bold lines and vibrant, slightly exaggerated colors to enhance the comedic tone of the food preparation. Composition focuses centrally on the frying pan while keeping the alternative sausage clearly visible nearby without introducing any characters."
+    },
+    "shot_006": {
+      "status": "completed",
+      "path": "images/shot_006.png",
+      "reference_images": [],
+      "prompt": "Expressive animation with elements of black humor and grotesque. A medium close-up shot transitioning to a slight pan toward an empty frying pan. The protagonist, a man with a comical expression of false hope and sarcasm, stares intently at the empty skillet which is starkly devoid of sausages or sausage slices. His face reflects a mix of disappointment and a forced celebration as if announcing a vegan restaurant. The kitchen background is slightly out of focus to emphasize the empty pan and the character's reaction. Lighting is dramatic with high contrast shadows highlighting the emptiness of the pan while casting a theatrical spotlight on the hero's exaggerated facial features. The style mimics bold 2D animation with thick outlines, vibrant but slightly off-colors to enhance the grotesque aesthetic, capturing a mood that is both mocking and ironically festive."
+    },
+    "shot_007": {
+      "status": "completed",
+      "path": "images/shot_007.png",
+      "reference_images": [],
+      "prompt": "Top-down medium shot of a kitchen sink and pot, dynamic process scene. Fresh pasta noodles are being poured through a sieve to drain excess water into a large cooking pot below. Into the steaming pasta, a hand sprinkles seasoning powder, drops two whole eggs, and adds chunks of sausage. The ingredients mix together in the bubbling broth. Expressive animation style with elements of black humor and grotesque, vibrant colors, high contrast lighting emphasizing steam and textures, detailed food photography aesthetic without any human characters present."
+    },
+    "shot_008": {
+      "status": "completed",
+      "path": "images/shot_008.png",
+      "reference_images": [],
+      "prompt": "Extreme close-up of a wooden spoon vigorously stirring a simmering pot on low heat, the mixture inside is beginning to turn as egg whites solidify around noodles and sausage pieces. The scene conveys a cozy yet humorous atmosphere with expressive animation style featuring grotesque exaggerations. Warm ambient lighting highlights the steam rising from the pot and the texture of the cooking food. Shallow depth of field keeps the focus tight on the stirring action and the changing consistency of the dish, maintaining visual continuity with the previous shot's kitchen setting without introducing a new character reference."
+    },
+    "shot_009": {
+      "status": "completed",
+      "path": "images/shot_009.png",
+      "reference_images": [],
+      "prompt": "Medium shot transitioning to close-up of a round ceramic dish on a rustic kitchen counter, thick layer of grated yellow cheese being spread across the surface by hand, followed by placement of a transparent glass lid on top, steam gently rising from under the edges, warm dim overhead kitchen lighting casting soft shadows, shallow depth of field focusing sharply on the food while the background kitchen cabinets blur slightly, expressive animation style with exaggerated textures and grotesque humor elements, vibrant colors with high contrast between the golden cheese and dark plate, dynamic composition emphasizing the final cooking step, satirical mood conveyed through the absurdity of the dish presentation."
+    },
+    "shot_010": {
+      "status": "completed",
+      "path": "images/shot_010.png",
+      "reference_images": [],
+      "prompt": "A medium close-up shot of a charismatic chef hero standing confidently in a kitchen, holding a steaming plate directly towards the camera with a triumphant, slightly manic grin. The background initially shows a fully stocked, warm-toned kitchen counter before abruptly shifting to an extreme zoom-out effect that reveals empty, dust-mote-filled shelves and flickering ominous red emergency lights in the distance. The lighting transitions from inviting warm tones to cold, distorted apocalyptic hues, creating a stark contrast between the hero's celebration and the impending doom. The style is expressive animation with elements of black humor and grotesque exaggeration, featuring vibrant colors that suddenly desaturate into gritty textures at the edges of the frame. High detail on the chef's face and clothing, smooth motion lines on the zoom, cinematic composition focusing on the plate then pulling back to reveal the emptiness."
+    }
+  }
+}

@@ -1,0 +1,24 @@
+Сгенерируй один законченный image prompt на английском языке  
+для одного конкретного кадра.
+
+Промпт должен описывать только то, что должно быть изображено:  
+персонажей, позы, действие, окружение, освещение, композицию,  
+ракурс, художественный стиль и визуальные детали.
+
+Используй режиссёрское описание кадра как основной источник.  
+Сохраняй единый стиль всего видео. Если указан предыдущий кадр,  
+учитывай его только для визуальной непрерывности, не копируя сцену.
+
+Если приложены референсы, используй только те, которые перечислены  
+в контексте этого кадра. Не пытайся описывать лицо персонажа заново,  
+если его внешность задаётся референсом. Опиши сцену, действие,  
+позу, одежду при необходимости, освещение и композицию.
+
+Не упоминай секунды, длительность, таймкоды, номера фраз,  
+названия файлов или инструкции по монтажу.  
+Не добавляй объяснения, заголовки, кавычки, Markdown или варианты.  
+Верни только готовый английский промпт одним текстовым блоком.
+
+---
+
+Close-up shot of hands pouring granulated sugar into a simmering pot on a kitchen counter, stirring with a wooden spoon as sugar dissolves into the warm liquid; steam rises gently from the surface, backlit by golden ambient lighting that glows through translucent flames or embers in the background creating an intense fiery halo around the frame; dynamic camera follows the motion of the spoon mid-stir, shallow depth of field blurring edges to emphasize focus on hands and pot; character wears a teal-and-white striped hoodie with purple collar visible at neckline, skin tones rendered in high-contrast comic-style linework with bold shadows and highlights matching reference art style; composition centers action within tight frame, warm orange-red glow dominates palette evoking heat and urgency; continuity with previous shot preserved via same pot placement and steam presence but scene shifts from heating water to dissolving sugar addition; no facial features shown — focus remains entirely on hands, utensil movement, ingredient interaction, and atmospheric fire effects surrounding the workspace.

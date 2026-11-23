@@ -1,0 +1,25 @@
+llm:
+  provider: ollama
+  model: qwen3.5:9b
+  think: false
+  temperature: 0.4
+  num_ctx: 8192
+  num_predict: 8192
+
+references:
+  max_count: 2
+  allowed_extensions:
+    - .png
+    - .jpg
+    - .jpeg
+    - .webp
+
+comfyui:
+  url: http://127.0.0.1:8188
+  workflow_path: video_minimax_h3_r2v.json
+  timeout_seconds: 3600
+  clip_duration_seconds: 6
+  use_4step_lora: false
+
+output:
+  directory: projects

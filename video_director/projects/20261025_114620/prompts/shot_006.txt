@@ -1,0 +1,5 @@
+This is a mistake. The provided JSON context describes a cooking scene (showing water temperature and a thermometer), but the attached image is an anime-style portrait of a man with short hair against a background of fire. These two inputs are completely contradictory.
+
+As per your instructions, I must describe the attached image. Therefore, here is the prompt generated strictly based on the visual content of the provided image:
+
+A tight close-up portrait of a young man in a dynamic manga and anime style. He has short dark hair and a serious, stoic expression with narrowed eyes. His skin is rendered with distinct ink lines showing high tension and strain, highlighted by a warm, fiery orange glow coming from behind him. The background features intense, stylized flames rising up, creating a hellish atmosphere with flying embers and sparks. He wears a teal and white varsity jacket over a blue t-shirt. The lighting is dramatic, casting deep shadows that emphasize the contours of his face and neck muscles, typical of high-stakes fight scenes.

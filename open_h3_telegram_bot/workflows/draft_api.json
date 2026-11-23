@@ -1,0 +1,270 @@
+{
+  "2": {
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader"
+  },
+  "3": {
+    "inputs": {
+      "lora_name": "open_h3_regenerate_2k_lora.safetensors",
+      "curve_name": "sharp_curve_branches.safetensors",
+      "curve_table": "minimaxH3INT8INT6INT4_ref2vaINT8Pruned.safetensors",
+      "strength": 1,
+      "curve_strength": 1,
+      "lora_dtype": "bf16",
+      "model": [
+        "2",
+        0
+      ]
+    },
+    "class_type": "OpenH3RegenLora"
+  },
+  "4": {
+    "inputs": {
+      "selection": "sol-attn",
+      "selection.tau": 1.2,
+      "start_percent": 0,
+      "end_percent": 0.9,
+      "dense_blocks": "0,1,49",
+      "min_tokens": 12288,
+      "extra_tokens": 256,
+      "sink_conditioning": "exact_kv_and_rows",
+      "verbose": true,
+      "model": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "BlockSparseAttention"
+  },
+  "5": {
+    "inputs": {
+      "source": [
+        "3",
+        1
+      ]
+    },
+    "class_type": "PreviewAny"
+  },
+  "6": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader"
+  },
+  "7": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "8": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader"
+  },
+  "9": {
+    "inputs": {
+      "file": "INPUT_VIDEO.mp4",
+      "video-preview": ""
+    },
+    "class_type": "LoadVideo"
+  },
+  "10": {
+    "inputs": {
+      "video": [
+        "9",
+        0
+      ]
+    },
+    "class_type": "GetVideoComponents"
+  },
+  "11": {
+    "inputs": {
+      "size": "576p (1024x576)",
+      "max_frames": 121,
+      "source_fps": [
+        "10",
+        2
+      ],
+      "images": [
+        "10",
+        0
+      ]
+    },
+    "class_type": "OpenH3RegenPrepareDraft"
+  },
+  "12": {
+    "inputs": {
+      "pixels": [
+        "11",
+        0
+      ],
+      "vae": [
+        "7",
+        0
+      ]
+    },
+    "class_type": "VAEEncode"
+  },
+  "13": {
+    "inputs": {
+      "fps": 24,
+      "server_url": "http://127.0.0.1:8000/v1",
+      "model": "",
+      "api_key_env": "H3_LLM_API_KEY",
+      "send_as": "video (motion)",
+      "format": "H3 text-to-video (shots + soundscape)",
+      "extra_instructions": "",
+      "max_tokens": 1500,
+      "temperature": 0.3,
+      "seed": 0,
+      "thinking": false,
+      "manual_prompt": "привет",
+      "ca_file": "",
+      "images": [
+        "11",
+        0
+      ]
+    },
+    "class_type": "OpenH3VideoToPrompt"
+  },
+  "14": {
+    "inputs": {
+      "source": [
+        "13",
+        0
+      ]
+    },
+    "class_type": "PreviewAny"
+  },
+  "15": {
+    "inputs": {
+      "source": [
+        "13",
+        1
+      ]
+    },
+    "class_type": "PreviewAny"
+  },
+  "16": {
+    "inputs": {
+      "text": [
+        "13",
+        0
+      ],
+      "clip": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode"
+  },
+  "17": {
+    "inputs": {
+      "model_name": "minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors",
+      "resolution": "2k (2560x1440)",
+      "precision": "bf16",
+      "temporal_chunking": false,
+      "latent": [
+        "12",
+        0
+      ]
+    },
+    "class_type": "OpenH3RegenUpscale"
+  },
+  "18": {
+    "inputs": {
+      "audio_mode": "silence (reference)",
+      "latent": [
+        "17",
+        0
+      ],
+      "audio_vae": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "OpenH3RegenRefineLatent"
+  },
+  "19": {
+    "inputs": {
+      "steps": 3,
+      "start_sigma": 0.8
+    },
+    "class_type": "OpenH3RegenSigmas"
+  },
+  "20": {
+    "inputs": {
+      "noise_seed": 1766580932
+    },
+    "class_type": "RandomNoise"
+  },
+  "21": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect"
+  },
+  "22": {
+    "inputs": {
+      "model": [
+        "4",
+        0
+      ],
+      "conditioning": [
+        "16",
+        0
+      ]
+    },
+    "class_type": "BasicGuider"
+  },
+  "23": {
+    "inputs": {
+      "noise": [
+        "20",
+        0
+      ],
+      "guider": [
+        "22",
+        0
+      ],
+      "sampler": [
+        "21",
+        0
+      ],
+      "sigmas": [
+        "19",
+        0
+      ],
+      "latent_image": [
+        "18",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced"
+  },
+  "24": {
+    "inputs": {
+      "frame_count": [
+        "11",
+        1
+      ],
+      "filename_prefix": "open_h3_regen",
+      "samples": [
+        "23",
+        0
+      ],
+      "audio": [
+        "10",
+        1
+      ]
+    },
+    "class_type": "OpenH3SaveRefinedLatent"
+  }
+}

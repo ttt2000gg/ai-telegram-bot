@@ -1,0 +1,237 @@
+{
+  "project_id": "20261027_002331",
+  "source": {
+    "story": "Привет мабой! Денег нет а бухать хочеться? Выход есть! Сегодня мы будем готовить сахарную брагу. Чтобы у тебя дома получилась ядерная смесь, которую даже дед не рискнёт попробовать. Нам понадобятся всего три ингредиента - дрожжи, сахар и вода. Пропорции такие: один килограмм сахара на четыре литра воды и двадцать грамм спиртовых дрожжей. Если у тебя по-другому, я ебал это считать, поэтому калькулятор сам откроешь. Берём кастрюльку, наливаем туда литр воды и греем до сорока градусов. Засыпаем сахар и размешиваем ёпта. Когда сахар растворился, доливаем оставшуюся воду. Также можете спиздить у бабки на улице пару груш или слив и перемолоть в пюре, чтобы эта жижа была с фруктовыми нотками. Время для наших кентов дрожжей. Хуярим двадцать грамм в это мЕсево и размешиваем. Всё ёпта, теперь осталось только перелить всю эту жижу в пятилитровую баклажку, натянуть резиновую перчатку на горлышко и продырявить её разок иголкой. Положи эту тему в тёмное место и жди дня три. Когда брага будет готова, она не должна быть сладкой, вкус должен быть горьким, как пятка твоей дохлой мамки. В следующем видео я расскажу, как превратить эту жижу в нормальное бухло. Подписывайся на канал, чтоб не проебать новые серии!"
+  },
+  "references": [
+    {
+      "index": 1,
+      "path": "/home/t2g/ai-telegram-bot/vd_test/photo_2025-09-30_19-52-13.jpg",
+      "role": "Главный персонаж",
+      "note": ""
+    }
+  ],
+  "title": "Секреты сахарной браги: от ингредиентов до брожения",
+  "concept": "Визуально привлекательный процесс приготовления домашней браги в стиле уютного, но немного дерзкого кулинарного шоу. Акцент на текстурах, пузырьках и теплом освещении.",
+  "visual_style": "Cinematic warm lighting, shallow depth of field for close-ups, dynamic handheld camera movements for cooking actions, high contrast to emphasize textures like sugar crystals and yeast foam.",
+  "status": "planned",
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "scene_summary": "Увлеченный повара с улыбкой и жестикулирует в современной кухне, представляя зрителям процесс создания 'ядерной' браги. Он держит в руке миску с дрожжами.",
+      "action": "Повар энергично размахивает рукой, показывая на ингредиенты, затем берет пакетик с дрожжами и показывает его камере.",
+      "location": "Современная кухня с деревянными столешницами и ярким освещением.",
+      "camera": "Средний план (Medium Shot), камера слегка покачивается, имитируя живой взгляд повара. Фокус на лице и жесте с дрожжами.",
+      "mood": "Веселый, интригующий, немного дерзкий.",
+      "video_prompt": "A charismatic cook in a modern kitchen, smiling and gesturing enthusiastically towards the camera while holding a packet of yeast. The lighting is warm and inviting. He moves with energy, explaining the process through expressive hand movements. High definition, cinematic color grading, shallow depth of field blurring the background slightly to focus on the subject. Use the person in the reference image as the exact identity of the main character. Preserve the same facial identity throughout the entire video. Do not change the face, facial proportions, hairstyle, or other recognizable features. Keep the character's clothing consistent with the scene description. Do not introduce new outfits, uniforms, or costumes unless explicitly requested. Identity preservation is the highest priority.",
+      "reference_images": [
+        1
+      ],
+      "continuity_notes": "Видеть повара в той же одежде (фартук, рубашка) и на том же фоне."
+    },
+    {
+      "shot_id": "shot_002",
+      "scene_summary": "На столе крупным планом лежат три основных ингредиента: сахар, дрожжи и вода.",
+      "action": "Камера медленно проходит над тремя предметами: мешочком с сахаром, пакетиком с дрожжами и прозрачным стаканом воды. Сахар высыпается в миску.",
+      "location": "Кухонный стол, вид сверху-сбоку (Overhead/High Angle).",
+      "camera": "Макро-камера или крупный план (Close-up), плавное горизонтальное движение камеры от одного ингредиента к другому.",
+      "mood": "Чистый, аппетитный, с акцентом на текстуры.",
+      "video_prompt": "Macro close-up shot of three ingredients on a wooden kitchen counter: a bag of white sugar crystals, a small packet of yeast, and a glass of clear water. The camera slowly pans across them. Sugar is poured into a ceramic bowl, creating a mound of white granules. The lighting highlights the texture of the sugar and the transparency of the water. No text overlays.",
+      "reference_images": [],
+      "continuity_notes": "Сохранить деревянную текстуру стола и освещение."
+    },
+    {
+      "shot_id": "shot_003",
+      "scene_summary": "Повар растворяет сахар в теплой воде, помешивая смесь деревянной ложкой.",
+      "action": "В кадре кастрюля с водой. Повар добавляет сахар и энергично размешивает его деревянной ложкой до полного растворения.",
+      "location": "Кухонная столешница.",
+      "camera": "Средний план (Medium Shot), камера фиксирует процесс смешивания, легкий зуминг на руки повара.",
+      "mood": "Действенный, ритмичный.",
+      "video_prompt": "A cook's hands pouring sugar into a ceramic pot containing warm water. The cook stirs the mixture vigorously with a wooden spoon until the sugar dissolves completely. Steam rises gently from the pot. The camera focuses on the swirling liquid and the texture of the sugar disappearing. Warm, soft lighting.",
+      "reference_images": [],
+      "continuity_notes": "Использовать ту же деревянную ложку и керамическую посуду."
+    },
+    {
+      "shot_id": "shot_004",
+      "scene_summary": "Повар добавляет оставшуюся воду и перемалывает фрукты в пюре, смешивая их с жидкостью.",
+      "action": "В кастрюлю доливают воду. Затем повара кладет в смесь размятые груши или сливы и продолжает мешать деревянной ложкой.",
+      "location": "Кухонная столешница.",
+      "camera": "Средний план (Medium Shot), статичный кадр, показывающий добавление ингредиентов.",
+      "mood": "Творческий, домашний.",
+      "video_prompt": "The cook pours more water into the pot containing the sugar solution. Then, mashed fruit (pears or plums) is added to the mixture. The cook stirs everything together with a wooden spoon, ensuring the fruit is fully incorporated. The liquid turns slightly cloudy and takes on a fruity hue. Natural kitchen lighting.",
+      "reference_images": [],
+      "continuity_notes": "Сохранить керамическую кастрюлю и деревянную ложку."
+    },
+    {
+      "shot_id": "shot_005",
+      "scene_summary": "Повар активизирует дрожжи, добавляя их в смесь.",
+      "action": "Повар высыпает содержимое пакетика с дрожжами в кастрюлю и тщательно размешивает массу, создавая пену.",
+      "location": "Кухонная столешница.",
+      "camera": "Крупный план (Close-up) на руки повара и содержимое кастрюли.",
+      "mood": "Научный, экспериментальный.",
+      "video_prompt": "A close-up shot of the cook emptying a packet of yeast into the pot. The contents dissolve and mix with the sugary fruit liquid. The cook stirs vigorously, creating a frothy surface on top of the mixture. Bubbles form as the yeast activates. Soft focus background.",
+      "reference_images": [],
+      "continuity_notes": "Показать процесс активации дрожжей."
+    },
+    {
+      "shot_id": "shot_006",
+      "scene_summary": "Готовая смесь переливается в большую стеклянную банку, на которую надевают резиновую перчатку.",
+      "action": "Повар аккуратно переливает жидкость из кастрюли в большую прозрачную стеклянную банку (5 литров). Затем надевает зеленую резиновую перчатку на горлышко банки и прокалывает её иглой.",
+      "location": "Кухонная столешница.",
+      "camera": "Средний план (Medium Shot), камера следует за движением жидкости, затем фиксирует момент с перчаткой.",
+      "mood": "Технический, аккуратный.",
+      "video_prompt": "The cook carefully pours the fermented mixture from the pot into a large clear glass jar. Once filled, the cook puts on a green rubber glove over the mouth of the jar. The cook then uses a needle to poke a small hole in the glove. The liquid inside is visible through the glass.",
+      "reference_images": [],
+      "continuity_notes": "Использовать ту же стеклянную банку и зеленую резиновую перчатку."
+    },
+    {
+      "shot_id": "shot_007",
+      "scene_summary": "Банка с брагой стоит в темном месте, камера показывает процесс брожения.",
+      "action": "Камера медленно приближается к банке, стоящей в темноте. Видны пузырьки газа, поднимающиеся вверх через жидкость и перчатку.",
+      "location": "Темное место (шкаф или подвал).",
+      "camera": "Крупный план (Close-up), статичная камера с очень медленным зумингом на банку.",
+      "mood": "Мистический, спокойный, процессуальный.",
+      "video_prompt": "A static close-up shot of the glass jar sitting in a dark environment. Bubbles rise steadily through the liquid inside the jar, distorting the view slightly. The rubber glove on top remains intact but shows signs of pressure. The lighting is dim, creating a moody atmosphere suitable for fermentation.",
+      "reference_images": [],
+      "continuity_notes": "Показать процесс брожения без вмешательства человека."
+    },
+    {
+      "shot_id": "shot_008",
+      "scene_summary": "Повар дегустирует готовую брагу, морщась от горького вкуса.",
+      "action": "Повар берет ложку с жидкостью и пробует её. Его лицо выражает отвращение или удивление горечи.",
+      "location": "Кухонная столешница.",
+      "camera": "Средний план (Medium Shot), фокус на лице повара и реакции.",
+      "mood": "Драматичный, комичный.",
+      "video_prompt": "The cook takes a spoonful of the finished brew and tastes it. His facial expression changes to one of surprise or disgust at the bitter flavor. He makes a grimace and shakes his head slightly. The lighting is warm, highlighting the texture of his face.",
+      "reference_images": [
+        1
+      ],
+      "continuity_notes": "Использовать ту же одежду повара."
+    },
+    {
+      "shot_id": "shot_009",
+      "scene_summary": "Повар машет рукой в камеру, приглашая подписаться на канал.",
+      "action": "Повар улыбается, делает жест 'подписывайся' и уходит с камеры или садится за стол.",
+      "location": "Кухня.",
+      "camera": "Средний план (Medium Shot), камера медленно отъезжает назад.",
+      "mood": "Дружелюбный, завершающий.",
+      "video_prompt": "The cook smiles at the camera and gestures towards the screen as if inviting viewers to subscribe. He then turns away or sits down at a table. The background remains the modern kitchen with warm lighting. A clean, professional ending shot.",
+      "reference_images": [],
+      "continuity_notes": ""
+    }
+  ],
+  "generated_videos": {
+    "shot_001": {
+      "status": "completed",
+      "path": "clips/shot_001.mp4",
+      "prompt": "A charismatic cook in a modern kitchen, smiling and gesturing enthusiastically towards the camera while holding a packet of yeast. The lighting is warm and inviting. He moves with energy, explaining the process through expressive hand movements. High definition, cinematic color grading, shallow depth of field blurring the background slightly to focus on the subject. Use the person in the reference image as the exact identity of the main character. Preserve the same facial identity throughout the entire video. Do not change the face, facial proportions, hairstyle, or other recognizable features. Keep the character's clothing consistent with the scene description. Do not introduce new outfits, uniforms, or costumes unless explicitly requested. Identity preservation is the highest priority.",
+      "reference_images": [
+        1
+      ],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_001_00002_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    },
+    "shot_002": {
+      "status": "completed",
+      "path": "clips/shot_002.mp4",
+      "prompt": "Macro close-up shot of three ingredients on a wooden kitchen counter: a bag of white sugar crystals, a small packet of yeast, and a glass of clear water. The camera slowly pans across them. Sugar is poured into a ceramic bowl, creating a mound of white granules. The lighting highlights the texture of the sugar and the transparency of the water. No text overlays.",
+      "reference_images": [],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_002_00001_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    },
+    "shot_003": {
+      "status": "completed",
+      "path": "clips/shot_003.mp4",
+      "prompt": "A cook's hands pouring sugar into a ceramic pot containing warm water. The cook stirs the mixture vigorously with a wooden spoon until the sugar dissolves completely. Steam rises gently from the pot. The camera focuses on the swirling liquid and the texture of the sugar disappearing. Warm, soft lighting.",
+      "reference_images": [],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_003_00001_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    },
+    "shot_004": {
+      "status": "completed",
+      "path": "clips/shot_004.mp4",
+      "prompt": "The cook pours more water into the pot containing the sugar solution. Then, mashed fruit (pears or plums) is added to the mixture. The cook stirs everything together with a wooden spoon, ensuring the fruit is fully incorporated. The liquid turns slightly cloudy and takes on a fruity hue. Natural kitchen lighting.",
+      "reference_images": [],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_004_00001_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    },
+    "shot_005": {
+      "status": "completed",
+      "path": "clips/shot_005.mp4",
+      "prompt": "A close-up shot of the cook emptying a packet of yeast into the pot. The contents dissolve and mix with the sugary fruit liquid. The cook stirs vigorously, creating a frothy surface on top of the mixture. Bubbles form as the yeast activates. Soft focus background.",
+      "reference_images": [],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_005_00001_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    },
+    "shot_006": {
+      "status": "completed",
+      "path": "clips/shot_006.mp4",
+      "prompt": "The cook carefully pours the fermented mixture from the pot into a large clear glass jar. Once filled, the cook puts on a green rubber glove over the mouth of the jar. The cook then uses a needle to poke a small hole in the glove. The liquid inside is visible through the glass.",
+      "reference_images": [],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_006_00001_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    },
+    "shot_007": {
+      "status": "completed",
+      "path": "clips/shot_007.mp4",
+      "prompt": "A static close-up shot of the glass jar sitting in a dark environment. Bubbles rise steadily through the liquid inside the jar, distorting the view slightly. The rubber glove on top remains intact but shows signs of pressure. The lighting is dim, creating a moody atmosphere suitable for fermentation.",
+      "reference_images": [],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_007_00001_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    },
+    "shot_008": {
+      "status": "completed",
+      "path": "clips/shot_008.mp4",
+      "prompt": "The cook takes a spoonful of the finished brew and tastes it. His facial expression changes to one of surprise or disgust at the bitter flavor. He makes a grimace and shakes his head slightly. The lighting is warm, highlighting the texture of his face.",
+      "reference_images": [
+        1
+      ],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_008_00001_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    },
+    "shot_009": {
+      "status": "completed",
+      "path": "clips/shot_009.mp4",
+      "prompt": "The cook smiles at the camera and gestures towards the screen as if inviting viewers to subscribe. He then turns away or sits down at a table. The background remains the modern kitchen with warm lighting. A clean, professional ending shot.",
+      "reference_images": [],
+      "duration_seconds_requested": 6.0,
+      "comfyui_output": {
+        "filename": "shot_009_00002_.mp4",
+        "subfolder": "video_director/20261027_002331",
+        "type": "output"
+      }
+    }
+  }
+}

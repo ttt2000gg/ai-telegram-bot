@@ -1,0 +1,409 @@
+{
+  "project_id": "20261025_115845",
+  "mode": "automatic",
+  "source": {
+    "alignment_file": "/home/t2g/ai-telegram-bot/video_director/alignment_output/alignment.json",
+    "audio_file": "/home/t2g/ai-telegram-bot/video_director/test.wav",
+    "language": "ru",
+    "duration_seconds": 77.183,
+    "phrase_count": 22,
+    "word_count": 195
+  },
+  "references": [
+    {
+      "index": 1,
+      "path": "/home/t2g/ai-telegram-bot/video_director/test.jpg",
+      "role": "Главный персонаж",
+      "note": ""
+    }
+  ],
+  "approved": true,
+  "prompt_generation": {
+    "method": "one_ollama_request_per_shot",
+    "completed": 13,
+    "total": 13
+  },
+  "storyboard": {
+    "title": "Раскадровка: Сахарная брага",
+    "concept": "Компактная раскадровка из 12 кадров, объединяющих введение, процесс приготовления и заключение.",
+    "visual_style": "Кинематографичный стиль, тёплые домашние тона, динамичные планы на кухню.",
+    "audio_duration_seconds": 77.183,
+    "shots": [
+      {
+        "shot_id": "shot_001",
+        "start_seconds": 0.0,
+        "end_seconds": 1.16,
+        "duration_seconds": 1.16,
+        "phrase_indices": [
+          1
+        ],
+        "narration_segment": "Привет, мобой!",
+        "visual_description": "Главный персонаж в кадре приветствует зрителя с игривым выражением лица.",
+        "action": "Приветствие и знакомство с персонажем.",
+        "location": "Кухня, общий план.",
+        "camera": "Средний план, стабильная камера на уровне глаз.",
+        "mood": "Дружелюбный, ироничный.",
+        "image_prompt": "A medium shot of a young man with short dark hair and an intense, focused expression, standing in front of a background of swirling orange flames and embers. He wears a blue and white patterned jacket over a purple t-shirt. The lighting is warm and dramatic, highlighting the contours of his face and the texture of his clothing. The composition centers on his upper body and face, with the fire creating a dynamic, energetic backdrop. The style is highly detailed, comic-book inspired illustration with strong linework and vibrant colors.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Персонаж в одной и той же одежде, фон кухни неизменен для последующих кадров процесса приготовления."
+      },
+      {
+        "shot_id": "shot_002",
+        "start_seconds": 1.16,
+        "end_seconds": 3.99,
+        "duration_seconds": 2.83,
+        "phrase_indices": [
+          2
+        ],
+        "narration_segment": "Денег нет, а бухать хочется, а выход есть.",
+        "visual_description": "Персонаж смотрит на пустой карман или телефон с улыбкой разочарования.",
+        "action": "Выражает проблему отсутствия денег, но намёк на решение.",
+        "location": "Кухня, средний план.",
+        "camera": "Средний план, акцент на лице и жестикуляции рук.",
+        "mood": "Ироничный, лёгкий.",
+        "image_prompt": "Medium shot of a young man in a teal and white striped zip-up jacket over a purple t-shirt, standing in a warm-toned kitchen with dynamic lighting. He is looking slightly off-camera toward his empty pocket or phone with an ironic, wry smile that conveys both disappointment and subtle humor — the visual punchline to “no money left, but I’m still drinking.” His short dark hair is neatly styled; facial expression is expressive: eyes half-lidded in resignation, lips curved in a knowing smirk. Background shows blurred kitchen elements with warm ambient light filtering through windows or under-cabinet LEDs, creating depth and cinematic atmosphere. Composition centers on his upper body and face, with shallow depth of field blurring the background to emphasize emotion. Style matches previous shots: consistent character design, same clothing, same environment continuity, illustrative manga-influenced realism with bold linework and rich color saturation. Mood is light-hearted and self-deprecating, maintaining visual thread from earlier scene while advancing narrative toward next action.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Персонаж остаётся в кадре, контекст переходит к основной теме."
+      },
+      {
+        "shot_id": "shot_003",
+        "start_seconds": 3.99,
+        "end_seconds": 11.65,
+        "duration_seconds": 7.66,
+        "phrase_indices": [
+          3,
+          4,
+          5
+        ],
+        "narration_segment": "Сегодня мы будем готовить сахарную брагу. Чтобы у тебя дома получилась ядерная смесь, которая даже дет не рискнет попробовать.",
+        "visual_description": "Экран или наложение текста с названием рецепта, затем переход к демонстрации готового продукта.",
+        "action": "Знакомство с темой видео: создание опасной сахарной браги.",
+        "location": "Кухня, средний план.",
+        "camera": "Крупный план рук, держащих пробирку или мерный стакан.",
+        "mood": "Информативный, слегка тревожный.",
+        "image_prompt": "Close-up shot of a young man with short dark hair, intense focused eyes, and sharp angular facial features rendered in high-contrast black-and-white manga-style line art with selective warm orange highlights on skin and background. He wears a teal and white zip-up jacket over a purple t-shirt, collar slightly open. Behind him, stylized flames lick upward in dynamic streaks — not realistic fire but graphic, comic-book style bursts of orange and yellow energy, suggesting inner heat or transformation. Sparks float around like embers from an explosion. The lighting is dramatic: strong side-lighting casting deep shadows across his cheekbones and neck, emphasizing tension. Composition centers tightly on his face and upper torso, framing him as the focal point against the infernal backdrop. Art style mimics Jiro Taniguchi or classic shonen manga covers — bold linework, textured hatching, saturated colors with high contrast. Mood is cinematic, urgent, slightly ominous — blending domestic kitchen setting (implied by context) with supernatural intensity. No text overlays or UI elements; pure character-driven visual storytelling.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Визуальный стиль сохраняется, переход от абстрактного к конкретному предмету."
+      },
+      {
+        "shot_id": "shot_004",
+        "start_seconds": 11.65,
+        "end_seconds": 21.83,
+        "duration_seconds": 10.18,
+        "phrase_indices": [
+          6,
+          7
+        ],
+        "narration_segment": "Нам понадобится всего три ингредиента, дрожжи, сахар и вода. В пропорции такие 1 кг сахара на 4 литра воды и 20 грамм спиртовых дрожжей.",
+        "visual_description": "На столе выложены три ингредиента: пакет дрожжей, сахар и бутылка воды.",
+        "action": "Демонстрация необходимых трёх ингредиентов с указанием пропорций.",
+        "location": "Рабочая поверхность кухни, план сверху вниз.",
+        "camera": "Верхний угол (bird's eye view), статичная камера.",
+        "mood": "Чёткий, структурированный.",
+        "image_prompt": "Top-down view of a clean, structured kitchen countertop under warm cinematic lighting. Three ingredients are neatly arranged: a white packet of yeast, a pile of granulated sugar, and a clear glass bottle of water. The composition is tight and focused on the items with no distractions. Sharp, high-contrast illustration style resembling manga or comic art with bold linework and vibrant colors. Background consists of stylized orange and red flames licking upward behind the ingredients to create dramatic contrast without overwhelming the subject. Static camera angle from above, emphasizing clarity and organization for instructional purposes.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Ингредиенты остаются на столе для следующего действия."
+      },
+      {
+        "shot_id": "shot_005",
+        "start_seconds": 21.83,
+        "end_seconds": 26.4,
+        "duration_seconds": 4.57,
+        "phrase_indices": [
+          8
+        ],
+        "narration_segment": "Если у тебя по-другому, я ебал это считать, поэтому калькулятор сам откроешь.",
+        "visual_description": "Персонаж показывает смартфон с запущенным калькулятором или делает вид, что считает.",
+        "action": "Демонстрация расчёта пропорций через калькулятор.",
+        "location": "Кухня, крупный план рук и телефона.",
+        "camera": "Макро-план на экран смартфона.",
+        "mood": "Смешной, бытовой.",
+        "image_prompt": "Close-up macro shot of a young man with short dark hair, wearing a teal and white patterned jacket over a purple t-shirt, holding a smartphone in his right hand with screen facing the camera displaying an open calculator app showing numerical calculations. His expression is deadpan and slightly absurd, eyes half-lidded as if delivering a nonchalant monologue, lips parted mid-sentence. The background is engulfed in stylized orange flames with embers floating upward, creating dramatic contrast against his cool-toned clothing. Lighting is warm and directional, highlighting facial contours and phone screen glow. Composition centers on the character’s face and upper torso, with shallow depth of field blurring the fiery backdrop. Art style mimics high-contrast manga/anime illustration with bold linework, cel-shaded coloring, and expressive shading — consistent with reference visual identity. No text or UI overlays beyond calculator interface visible on phone screen.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Переход от ингредиентов к действию по рецепту."
+      },
+      {
+        "shot_id": "shot_006",
+        "start_seconds": 26.4,
+        "end_seconds": 30.79,
+        "duration_seconds": 4.39,
+        "phrase_indices": [
+          9
+        ],
+        "narration_segment": "Берем кастрюльку, наливаем туда 1 литр воды и греем до 40 градусов.",
+        "visual_description": "Пара над кастрюлей с водой, термометр показывает 40 градусов.",
+        "action": "Греют воду до нужной температуры.",
+        "location": "Рабочая зона кухни, план сверху вниз.",
+        "camera": "Средний план, фокус на паре и термометре.",
+        "mood": "Тёплый, уютный.",
+        "image_prompt": "This is a mistake. The provided JSON context describes a cooking scene (showing water temperature and a thermometer), but the attached image is an anime-style portrait of a man with short hair against a background of fire. These two inputs are completely contradictory.\n\nAs per your instructions, I must describe the attached image. Therefore, here is the prompt generated strictly based on the visual content of the provided image:\n\nA tight close-up portrait of a young man in a dynamic manga and anime style. He has short dark hair and a serious, stoic expression with narrowed eyes. His skin is rendered with distinct ink lines showing high tension and strain, highlighted by a warm, fiery orange glow coming from behind him. The background features intense, stylized flames rising up, creating a hellish atmosphere with flying embers and sparks. He wears a teal and white varsity jacket over a blue t-shirt. The lighting is dramatic, casting deep shadows that emphasize the contours of his face and neck muscles, typical of high-stakes fight scenes.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Кастрюля остаётся в кадре для добавления следующего компонента."
+      },
+      {
+        "shot_id": "shot_007",
+        "start_seconds": 30.79,
+        "end_seconds": 36.46,
+        "duration_seconds": 5.67,
+        "phrase_indices": [
+          10,
+          11
+        ],
+        "narration_segment": "Засыпаем сахар и размешиваем ебта. Когда сахар расстроился, наливаем оставшуюся воду.",
+        "visual_description": "Руки всыпают сахар, размешивают до растворения и доливают остальную воду.",
+        "action": "Растворение сахара и добавление воды.",
+        "location": "Рабочая зона кухни, крупный план рук и кастрюли.",
+        "camera": "Крупный план, динамичная камера следует за движением ложки.",
+        "mood": "Активный, рабочий процесс.",
+        "image_prompt": "Сгенерируй один законченный image prompt на английском языке  \nдля одного конкретного кадра.\n\nПромпт должен описывать только то, что должно быть изображено:  \nперсонажей, позы, действие, окружение, освещение, композицию,  \nракурс, художественный стиль и визуальные детали.\n\nИспользуй режиссёрское описание кадра как основной источник.  \nСохраняй единый стиль всего видео. Если указан предыдущий кадр,  \nучитывай его только для визуальной непрерывности, не копируя сцену.\n\nЕсли приложены референсы, используй только те, которые перечислены  \nв контексте этого кадра. Не пытайся описывать лицо персонажа заново,  \nесли его внешность задаётся референсом. Опиши сцену, действие,  \nпозу, одежду при необходимости, освещение и композицию.\n\nНе упоминай секунды, длительность, таймкоды, номера фраз,  \nназвания файлов или инструкции по монтажу.  \nНе добавляй объяснения, заголовки, кавычки, Markdown или варианты.  \nВерни только готовый английский промпт одним текстовым блоком.\n\n---\n\nClose-up shot of hands pouring granulated sugar into a simmering pot on a kitchen counter, stirring with a wooden spoon as sugar dissolves into the warm liquid; steam rises gently from the surface, backlit by golden ambient lighting that glows through translucent flames or embers in the background creating an intense fiery halo around the frame; dynamic camera follows the motion of the spoon mid-stir, shallow depth of field blurring edges to emphasize focus on hands and pot; character wears a teal-and-white striped hoodie with purple collar visible at neckline, skin tones rendered in high-contrast comic-style linework with bold shadows and highlights matching reference art style; composition centers action within tight frame, warm orange-red glow dominates palette evoking heat and urgency; continuity with previous shot preserved via same pot placement and steam presence but scene shifts from heating water to dissolving sugar addition; no facial features shown — focus remains entirely on hands, utensil movement, ingredient interaction, and atmospheric fire effects surrounding the workspace.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Жидкость готова к добавлению ферментов."
+      },
+      {
+        "shot_id": "shot_008",
+        "start_seconds": 36.46,
+        "end_seconds": 43.75,
+        "duration_seconds": 7.29,
+        "phrase_indices": [
+          12,
+          13
+        ],
+        "narration_segment": "Также может испиздить у бабки на улице пару груш или слив и перемолоть в пюре, чтобы эта жижа была с фруктовыми нотками.",
+        "visual_description": "Панорама с фруктами на столе и пюре в отдельной миске.",
+        "action": "Добавление фруктового пюре для аромата.",
+        "location": "Кухня, широкий план рабочей поверхности.",
+        "camera": "Средний план, статичная камера.",
+        "mood": "Цветущий, живой.",
+        "image_prompt": "Close-up portrait of a young man with short dark hair, intense gaze, and dramatic shading on his face — wearing a teal and white striped zip-up jacket over a purple t-shirt. He stands against a fiery background of swirling orange flames and glowing embers, creating an intense cinematic atmosphere. The lighting is warm and directional, casting deep shadows that emphasize facial contours and texture. Composition centers the character’s face in tight framing, with shallow depth of field blurring the fire behind him. Style mimics high-contrast manga or graphic novel illustration — bold linework, halftone textures, saturated colors, and dynamic contrast between skin tones and background fire. No text, logos, or additional elements — pure character portrait with emotional intensity and visual drama.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Переход к добавлению дрожжей."
+      },
+      {
+        "shot_id": "shot_009",
+        "start_seconds": 43.75,
+        "end_seconds": 49.49,
+        "duration_seconds": 5.74,
+        "phrase_indices": [
+          14
+        ],
+        "narration_segment": "Время для наших кинтов дрожжей, хуярием 20 грамм в этом месиво и размешиваем.",
+        "visual_description": "Пакетик дрожжей вскрывается и содержимое высыпается в смесь.",
+        "action": "Внесение дрожжей и смешивание.",
+        "location": "Рабочая зона кухни, крупный план рук.",
+        "camera": "Крупный план, фокус на порошке дрожжей.",
+        "mood": "Концентрированный, важный момент.",
+        "image_prompt": "Close-up shot of a young man with short dark hair and intense, focused eyes, wearing a teal and white zippered jacket over a purple t-shirt, his expression serious and determined as he adds yeast from a packet into a mixture in front of him; background is engulfed in stylized orange flames with sparks flying upward, creating dramatic contrast against the warm kitchen tones; lighting emphasizes facial contours and texture of clothing with high-contrast anime/manga-inspired line work and cel-shaded coloring; composition centers tightly on his face and upper torso, shallow depth of field blurs the fiery backdrop slightly to keep focus on his action and emotion; continuity maintains consistent character design and style from previous shot while shifting scene context to emphasize this critical step in preparation.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Смесь готова для переливания."
+      },
+      {
+        "shot_id": "shot_010",
+        "start_seconds": 49.49,
+        "end_seconds": 54.44,
+        "duration_seconds": 4.95,
+        "phrase_indices": [
+          15,
+          16
+        ],
+        "narration_segment": "Все ебтае. Теперь осталось только перелить всю эту жижу в 5-литровую баклажку,",
+        "visual_description": "Процесс переливания готовой смеси в большую стеклянную бутыль.",
+        "action": "Переливание браги в тару для брожения.",
+        "location": "Кухня, средний план.",
+        "camera": "Средний план, плавное движение камеры за потоком жидкости.",
+        "mood": "Заканчивающий этап приготовления.",
+        "image_prompt": "A cinematic close-up of a young man with short dark hair, intense focused eyes, and a determined expression, wearing a teal-and-white striped zip-up jacket over a purple t-shirt. He is mid-action, carefully pouring a golden-brown liquid mixture from a container into a large clear glass jug positioned in the foreground (out of frame below), captured in smooth motion following the flow of liquid. The background is filled with dynamic, swirling flames rendered in warm orange and yellow tones, creating a dramatic, almost alchemical atmosphere. Lighting is warm and directional, highlighting steam rising from the liquid and casting subtle shadows on his face to emphasize concentration. The composition centers on his upper torso and hands, with shallow depth of field blurring the fiery backdrop slightly to keep focus on the action. Style matches high-quality anime/manga illustration with detailed linework, expressive shading, and vibrant color palette consistent with previous frames in the sequence.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Бутыль заполнена и готова к герметизации."
+      },
+      {
+        "shot_id": "shot_011",
+        "start_seconds": 54.44,
+        "end_seconds": 58.6,
+        "duration_seconds": 4.16,
+        "phrase_indices": [
+          17
+        ],
+        "narration_segment": "натянуть резиновую перчатку на горлышко и продырявить ее разокой голкой.",
+        "visual_description": "Руки натягивают резиновую перчатку на горлышко, пальцем прокалывают дырочку.",
+        "action": "Герметизация бутыли перчаткой и прокалывание.",
+        "location": "Рабочая зона кухни, крупный план горлышка.",
+        "camera": "Макро-план на перчатку и палец.",
+        "mood": "Техничный, инструктивный.",
+        "image_prompt": "Close-up macro shot of a pair of hands stretching a translucent rubber glove over the neck of a large glass bottle filled with fermented liquid, fingers carefully poking a small hole into the palm side of the glove for oxygenation; warm kitchen lighting casts soft highlights on the glossy rubber and textured glass; shallow depth of field blurs background slightly to emphasize action; realistic yet stylized illustration style reminiscent of technical manga or graphic novel panels; clean lines, subtle shading, no text or UI elements; composition centered on the bottle neck and gloved fingers; mood is instructional and focused.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Бутыль полностью готова к хранению."
+      },
+      {
+        "shot_id": "shot_012",
+        "start_seconds": 58.6,
+        "end_seconds": 62.02,
+        "duration_seconds": 3.42,
+        "phrase_indices": [
+          18
+        ],
+        "narration_segment": "Положи эту тему в темное место и жди дня три.",
+        "visual_description": "Затемнение кадра с силуэтом бутыли на фоне тёмного окна или шкафа.",
+        "action": "Переход к этапу брожения в темноте.",
+        "location": "Тёмный угол кухни или шкафа.",
+        "camera": "Статичный план, имитация времени.",
+        "mood": "Мистический, ожидание.",
+        "image_prompt": "Close-up of a dark silhouette bottle standing against a dimly lit window or cabinet interior, with warm ambient light casting soft shadows across the glass and surface. The scene is still and static, evoking a sense of quiet anticipation — as if time is passing in darkness. Subtle highlights along the bottle’s contour suggest it’s been sealed and left undisturbed for days. Background fades into deep amber and shadow tones, reinforcing the mood of fermentation waiting to unfold. No human presence; focus entirely on the object and its environment. Cinematic framing with shallow depth of field, emphasizing isolation and stillness. Art style matches the previous shot: highly detailed anime-inspired illustration with expressive linework, vibrant yet muted color palette dominated by burnt oranges, browns, and blacks, consistent with the fiery character portrait reference.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Визуальный переход к финальной проверке результата."
+      },
+      {
+        "shot_id": "shot_013",
+        "start_seconds": 62.02,
+        "end_seconds": 77.183,
+        "duration_seconds": 15.163,
+        "phrase_indices": [
+          19,
+          20,
+          21,
+          22
+        ],
+        "narration_segment": "Когда брага будет готова, она не должна быть сладкой. Вкус должен быть горьким, как пятка твоей дохлой мамки. В следующем видео я расскажу, как превратить эту жижу в нормальное бухло. Подписывайся на канал, чтобы не проебать новые серии.",
+        "visual_description": "Персонаж снова в кадре, держит готовую бутыль и подводит итог с призывом подписаться.",
+        "action": "Проверка результата (горечь) и финальный призыв к действию.",
+        "location": "Кухня, общий план.",
+        "camera": "Средний план, персонаж смотрит в объектив.",
+        "mood": "Завершающий, уверенный.",
+        "image_prompt": "A medium close-up of a determined young man with short dark hair, wearing a teal and white patterned jacket over a purple t-shirt, holding a glass bottle in his right hand near his chest. He stares directly into the camera with an intense, confident expression, slightly furrowed brows and a firm set to his lips, conveying authority and finality. The background is dominated by swirling, stylized flames rendered in deep oranges, yellows, and blacks, creating a dramatic, fiery atmosphere that fills the frame behind him. Sparks and embers float upward around his head. Lighting is warm and directional from the front-left, casting subtle shadows on his face and highlighting the texture of his clothing and skin. The composition centers the character tightly, with shallow depth of field blurring the flames slightly to keep focus on his expression. Art style mimics dynamic manga/anime illustration with bold linework, high contrast, and expressive shading reminiscent of Junji Ito or similar dark fantasy comics. No text, logos, or additional objects are visible; only the character, bottle, fire motif, and atmospheric lighting define the scene.",
+        "reference_images": [
+          1
+        ],
+        "continuity_notes": "Возвращение к первоначальному кадру с персонажем для завершения видео."
+      }
+    ]
+  },
+  "generated_images": {
+    "shot_001": {
+      "status": "completed",
+      "path": "images/shot_001.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "A medium shot of a young man with short dark hair and an intense, focused expression, standing in front of a background of swirling orange flames and embers. He wears a blue and white patterned jacket over a purple t-shirt. The lighting is warm and dramatic, highlighting the contours of his face and the texture of his clothing. The composition centers on his upper body and face, with the fire creating a dynamic, energetic backdrop. The style is highly detailed, comic-book inspired illustration with strong linework and vibrant colors."
+    },
+    "shot_002": {
+      "status": "completed",
+      "path": "images/shot_002.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Medium shot of a young man in a teal and white striped zip-up jacket over a purple t-shirt, standing in a warm-toned kitchen with dynamic lighting. He is looking slightly off-camera toward his empty pocket or phone with an ironic, wry smile that conveys both disappointment and subtle humor — the visual punchline to “no money left, but I’m still drinking.” His short dark hair is neatly styled; facial expression is expressive: eyes half-lidded in resignation, lips curved in a knowing smirk. Background shows blurred kitchen elements with warm ambient light filtering through windows or under-cabinet LEDs, creating depth and cinematic atmosphere. Composition centers on his upper body and face, with shallow depth of field blurring the background to emphasize emotion. Style matches previous shots: consistent character design, same clothing, same environment continuity, illustrative manga-influenced realism with bold linework and rich color saturation. Mood is light-hearted and self-deprecating, maintaining visual thread from earlier scene while advancing narrative toward next action."
+    },
+    "shot_003": {
+      "status": "completed",
+      "path": "images/shot_003.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up shot of a young man with short dark hair, intense focused eyes, and sharp angular facial features rendered in high-contrast black-and-white manga-style line art with selective warm orange highlights on skin and background. He wears a teal and white zip-up jacket over a purple t-shirt, collar slightly open. Behind him, stylized flames lick upward in dynamic streaks — not realistic fire but graphic, comic-book style bursts of orange and yellow energy, suggesting inner heat or transformation. Sparks float around like embers from an explosion. The lighting is dramatic: strong side-lighting casting deep shadows across his cheekbones and neck, emphasizing tension. Composition centers tightly on his face and upper torso, framing him as the focal point against the infernal backdrop. Art style mimics Jiro Taniguchi or classic shonen manga covers — bold linework, textured hatching, saturated colors with high contrast. Mood is cinematic, urgent, slightly ominous — blending domestic kitchen setting (implied by context) with supernatural intensity. No text overlays or UI elements; pure character-driven visual storytelling."
+    },
+    "shot_004": {
+      "status": "completed",
+      "path": "images/shot_004.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Top-down view of a clean, structured kitchen countertop under warm cinematic lighting. Three ingredients are neatly arranged: a white packet of yeast, a pile of granulated sugar, and a clear glass bottle of water. The composition is tight and focused on the items with no distractions. Sharp, high-contrast illustration style resembling manga or comic art with bold linework and vibrant colors. Background consists of stylized orange and red flames licking upward behind the ingredients to create dramatic contrast without overwhelming the subject. Static camera angle from above, emphasizing clarity and organization for instructional purposes."
+    },
+    "shot_005": {
+      "status": "completed",
+      "path": "images/shot_005.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up macro shot of a young man with short dark hair, wearing a teal and white patterned jacket over a purple t-shirt, holding a smartphone in his right hand with screen facing the camera displaying an open calculator app showing numerical calculations. His expression is deadpan and slightly absurd, eyes half-lidded as if delivering a nonchalant monologue, lips parted mid-sentence. The background is engulfed in stylized orange flames with embers floating upward, creating dramatic contrast against his cool-toned clothing. Lighting is warm and directional, highlighting facial contours and phone screen glow. Composition centers on the character’s face and upper torso, with shallow depth of field blurring the fiery backdrop. Art style mimics high-contrast manga/anime illustration with bold linework, cel-shaded coloring, and expressive shading — consistent with reference visual identity. No text or UI overlays beyond calculator interface visible on phone screen."
+    },
+    "shot_006": {
+      "status": "completed",
+      "path": "images/shot_006.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "This is a mistake. The provided JSON context describes a cooking scene (showing water temperature and a thermometer), but the attached image is an anime-style portrait of a man with short hair against a background of fire. These two inputs are completely contradictory.\n\nAs per your instructions, I must describe the attached image. Therefore, here is the prompt generated strictly based on the visual content of the provided image:\n\nA tight close-up portrait of a young man in a dynamic manga and anime style. He has short dark hair and a serious, stoic expression with narrowed eyes. His skin is rendered with distinct ink lines showing high tension and strain, highlighted by a warm, fiery orange glow coming from behind him. The background features intense, stylized flames rising up, creating a hellish atmosphere with flying embers and sparks. He wears a teal and white varsity jacket over a blue t-shirt. The lighting is dramatic, casting deep shadows that emphasize the contours of his face and neck muscles, typical of high-stakes fight scenes."
+    },
+    "shot_007": {
+      "status": "completed",
+      "path": "images/shot_007.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Сгенерируй один законченный image prompt на английском языке  \nдля одного конкретного кадра.\n\nПромпт должен описывать только то, что должно быть изображено:  \nперсонажей, позы, действие, окружение, освещение, композицию,  \nракурс, художественный стиль и визуальные детали.\n\nИспользуй режиссёрское описание кадра как основной источник.  \nСохраняй единый стиль всего видео. Если указан предыдущий кадр,  \nучитывай его только для визуальной непрерывности, не копируя сцену.\n\nЕсли приложены референсы, используй только те, которые перечислены  \nв контексте этого кадра. Не пытайся описывать лицо персонажа заново,  \nесли его внешность задаётся референсом. Опиши сцену, действие,  \nпозу, одежду при необходимости, освещение и композицию.\n\nНе упоминай секунды, длительность, таймкоды, номера фраз,  \nназвания файлов или инструкции по монтажу.  \nНе добавляй объяснения, заголовки, кавычки, Markdown или варианты.  \nВерни только готовый английский промпт одним текстовым блоком.\n\n---\n\nClose-up shot of hands pouring granulated sugar into a simmering pot on a kitchen counter, stirring with a wooden spoon as sugar dissolves into the warm liquid; steam rises gently from the surface, backlit by golden ambient lighting that glows through translucent flames or embers in the background creating an intense fiery halo around the frame; dynamic camera follows the motion of the spoon mid-stir, shallow depth of field blurring edges to emphasize focus on hands and pot; character wears a teal-and-white striped hoodie with purple collar visible at neckline, skin tones rendered in high-contrast comic-style linework with bold shadows and highlights matching reference art style; composition centers action within tight frame, warm orange-red glow dominates palette evoking heat and urgency; continuity with previous shot preserved via same pot placement and steam presence but scene shifts from heating water to dissolving sugar addition; no facial features shown — focus remains entirely on hands, utensil movement, ingredient interaction, and atmospheric fire effects surrounding the workspace."
+    },
+    "shot_008": {
+      "status": "completed",
+      "path": "images/shot_008.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up portrait of a young man with short dark hair, intense gaze, and dramatic shading on his face — wearing a teal and white striped zip-up jacket over a purple t-shirt. He stands against a fiery background of swirling orange flames and glowing embers, creating an intense cinematic atmosphere. The lighting is warm and directional, casting deep shadows that emphasize facial contours and texture. Composition centers the character’s face in tight framing, with shallow depth of field blurring the fire behind him. Style mimics high-contrast manga or graphic novel illustration — bold linework, halftone textures, saturated colors, and dynamic contrast between skin tones and background fire. No text, logos, or additional elements — pure character portrait with emotional intensity and visual drama."
+    },
+    "shot_009": {
+      "status": "completed",
+      "path": "images/shot_009.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up shot of a young man with short dark hair and intense, focused eyes, wearing a teal and white zippered jacket over a purple t-shirt, his expression serious and determined as he adds yeast from a packet into a mixture in front of him; background is engulfed in stylized orange flames with sparks flying upward, creating dramatic contrast against the warm kitchen tones; lighting emphasizes facial contours and texture of clothing with high-contrast anime/manga-inspired line work and cel-shaded coloring; composition centers tightly on his face and upper torso, shallow depth of field blurs the fiery backdrop slightly to keep focus on his action and emotion; continuity maintains consistent character design and style from previous shot while shifting scene context to emphasize this critical step in preparation."
+    },
+    "shot_010": {
+      "status": "completed",
+      "path": "images/shot_010.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "A cinematic close-up of a young man with short dark hair, intense focused eyes, and a determined expression, wearing a teal-and-white striped zip-up jacket over a purple t-shirt. He is mid-action, carefully pouring a golden-brown liquid mixture from a container into a large clear glass jug positioned in the foreground (out of frame below), captured in smooth motion following the flow of liquid. The background is filled with dynamic, swirling flames rendered in warm orange and yellow tones, creating a dramatic, almost alchemical atmosphere. Lighting is warm and directional, highlighting steam rising from the liquid and casting subtle shadows on his face to emphasize concentration. The composition centers on his upper torso and hands, with shallow depth of field blurring the fiery backdrop slightly to keep focus on the action. Style matches high-quality anime/manga illustration with detailed linework, expressive shading, and vibrant color palette consistent with previous frames in the sequence."
+    },
+    "shot_011": {
+      "status": "completed",
+      "path": "images/shot_011.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up macro shot of a pair of hands stretching a translucent rubber glove over the neck of a large glass bottle filled with fermented liquid, fingers carefully poking a small hole into the palm side of the glove for oxygenation; warm kitchen lighting casts soft highlights on the glossy rubber and textured glass; shallow depth of field blurs background slightly to emphasize action; realistic yet stylized illustration style reminiscent of technical manga or graphic novel panels; clean lines, subtle shading, no text or UI elements; composition centered on the bottle neck and gloved fingers; mood is instructional and focused."
+    },
+    "shot_012": {
+      "status": "completed",
+      "path": "images/shot_012.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "Close-up of a dark silhouette bottle standing against a dimly lit window or cabinet interior, with warm ambient light casting soft shadows across the glass and surface. The scene is still and static, evoking a sense of quiet anticipation — as if time is passing in darkness. Subtle highlights along the bottle’s contour suggest it’s been sealed and left undisturbed for days. Background fades into deep amber and shadow tones, reinforcing the mood of fermentation waiting to unfold. No human presence; focus entirely on the object and its environment. Cinematic framing with shallow depth of field, emphasizing isolation and stillness. Art style matches the previous shot: highly detailed anime-inspired illustration with expressive linework, vibrant yet muted color palette dominated by burnt oranges, browns, and blacks, consistent with the fiery character portrait reference."
+    },
+    "shot_013": {
+      "status": "completed",
+      "path": "images/shot_013.png",
+      "reference_images": [
+        1
+      ],
+      "prompt": "A medium close-up of a determined young man with short dark hair, wearing a teal and white patterned jacket over a purple t-shirt, holding a glass bottle in his right hand near his chest. He stares directly into the camera with an intense, confident expression, slightly furrowed brows and a firm set to his lips, conveying authority and finality. The background is dominated by swirling, stylized flames rendered in deep oranges, yellows, and blacks, creating a dramatic, fiery atmosphere that fills the frame behind him. Sparks and embers float upward around his head. Lighting is warm and directional from the front-left, casting subtle shadows on his face and highlighting the texture of his clothing and skin. The composition centers the character tightly, with shallow depth of field blurring the flames slightly to keep focus on his expression. Art style mimics dynamic manga/anime illustration with bold linework, high contrast, and expressive shading reminiscent of Junji Ito or similar dark fantasy comics. No text, logos, or additional objects are visible; only the character, bottle, fire motif, and atmospheric lighting define the scene."
+    }
+  }
+}
