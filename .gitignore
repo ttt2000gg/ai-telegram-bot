@@ -46,6 +46,7 @@ generated/
 *.mp3
 *.wav
 *.ogg
+*.mp4
 
 # =========================
 # ComfyUI and more
