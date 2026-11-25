@@ -4,3 +4,4 @@ aiosqlite>=0.20.0
 python-dotenv>=1.0.1
 httpx>=0.24.0
 faster-whisper>=1.0.0
+aiohttp-socks
