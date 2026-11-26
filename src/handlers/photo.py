@@ -46,13 +46,13 @@ async def process_simple_photo(message: types.Message, state: FSMContext):
             await state.clear()
             return
 
-    status = await message.answer("🌐 Перевожу промпт и генерирую изображение...")
+    status = await message.answer("🎨 Qwen Image 2.1 генерирует изображение...")
 
     try:
         img_bytes = await generate_image(message.text, mode="general")
 
         save_dir = get_user_media_dir(message.from_user.id, "generations")
-        file_path = save_dir / f"gen_{uuid.uuid4().hex}.jpg"
+        file_path = save_dir / f"gen_{uuid.uuid4().hex}.png"
         with open(file_path, "wb") as f:
             f.write(img_bytes)
 
@@ -62,7 +62,7 @@ async def process_simple_photo(message: types.Message, state: FSMContext):
             await change_balance(session, user.id, -price, "photo_gen", f"Генерация фото: {message.text[:30]}")
 
             sent_msg = await message.answer_photo(
-                BufferedInputFile(img_bytes, filename="result.jpg"),
+                BufferedInputFile(img_bytes, filename="result.png"),
                 caption=f"✅ Готово! (Списано: {price} монет)\n**Промпт:** {message.text}",
                 parse_mode="Markdown"
             )

@@ -511,23 +511,40 @@ async def run_workflow(workflow: dict) -> bytes:
     seed = random.randint(0, 2**63 - 1)
 
     for node in workflow.values():
-        if isinstance(node, dict) and node.get("class_type") == "KSampler":
-            node.setdefault("inputs", {})["seed"] = seed
+        if not isinstance(node, dict):
+            continue
+
+        node_type = node.get("class_type")
+        inputs = node.setdefault("inputs", {})
+
+        if node_type == "KSampler":
+            inputs["seed"] = seed
+        elif node_type == "RandomNoise":
+            inputs["noise_seed"] = seed
 
     timeout = httpx.Timeout(30.0, read=660.0)
-    async with httpx.AsyncClient(timeout=timeout, follow_redirects=True) as client:
-        response = await client.post(f"{COMFYUI_URL}/prompt", json={"prompt": workflow})
-        response.raise_for_status()
-        result = response.json()
 
+    async with httpx.AsyncClient(timeout=timeout, follow_redirects=True) as client:
+        response = await client.post(
+            f"{COMFYUI_URL}/prompt",
+            json={"prompt": workflow}
+        )
+        response.raise_for_status()
+
+        result = response.json()
         prompt_id = result.get("prompt_id")
+
         if not prompt_id:
             raise RuntimeError(f"ComfyUI не принял workflow: {result}")
 
         for _ in range(600):
             await asyncio.sleep(1)
-            response = await client.get(f"{COMFYUI_URL}/history/{prompt_id}")
+
+            response = await client.get(
+                f"{COMFYUI_URL}/history/{prompt_id}"
+            )
             response.raise_for_status()
+
             history = response.json()
 
             if prompt_id not in history:
@@ -550,45 +567,24 @@ async def run_workflow(workflow: dict) -> bytes:
                     return img_response.content
 
             status_info = entry.get("status", {})
+
             if status_info.get("status_str") == "error":
-                raise RuntimeError(f"Ошибка генерации ComfyUI: {status_info}")
+                raise RuntimeError(
+                    f"Ошибка генерации ComfyUI: {status_info}"
+                )
 
         raise TimeoutError("ComfyUI не вернул результат за 10 минут")
 
-
 async def generate_image(prompt: str, mode: str = "general") -> bytes:
-    workflow = load_workflow("sdxl_artistic.json")
-    styles = load_prompt_styles()
+    workflow = load_workflow("image_qwen_image_2_1_turbo_t2i.json")
 
-    english_prompt = await translate_to_english(prompt)
+    # Передаем пользовательский запрос в Qwen для переписывания промпта
+    workflow["459:471"]["inputs"]["prompt"] = prompt
 
-    style = styles.get(mode, styles.get("general", {}))
-    pos_suffix = style.get("positive_suffix", "")
-    neg_prompt = style.get("negative", "")
-
-    final_positive = f"{english_prompt}, {pos_suffix}".strip(", ") if pos_suffix else english_prompt
-    final_negative = neg_prompt
-
-    if "73" in workflow and isinstance(workflow["73"], dict):
-        inputs = workflow["73"].setdefault("inputs", {})
-        if "text_g" in inputs:
-            inputs["text_g"] = final_positive
-        if "text_l" in inputs:
-            inputs["text_l"] = final_positive
-        if "text" in inputs:
-            inputs["text"] = final_positive
-
-    if "74" in workflow and isinstance(workflow["74"], dict):
-        inputs = workflow["74"].setdefault("inputs", {})
-        if "text_g" in inputs:
-            inputs["text_g"] = final_negative
-        if "text_l" in inputs:
-            inputs["text_l"] = final_negative
-        if "text" in inputs:
-            inputs["text"] = final_negative
+    # Включаем автоматическое переписывание промпта
+    workflow["459:474"]["inputs"]["switch"] = True
 
     return await run_workflow(workflow)
-
 
 # ==========================================
 # 7. МАШИНА СОСТОЯНИЙ (FSM)
@@ -738,10 +734,17 @@ def kb_build_asset_selection(assets: list[Asset], selected_ids: set[int]):
 # ==========================================
 # 9. ЛОГИКА БОТА И ХЭНДЛЕРЫ
 # ==========================================
-session = AiohttpSession(proxy="socks5://127.0.0.1:1080")
+PROXY_URL = os.getenv("PROXY_URL", "").strip()
+
+if PROXY_URL:
+    session = AiohttpSession(proxy=PROXY_URL)
+    logging.info("Telegram: используется прокси")
+else:
+    session = AiohttpSession()
+    logging.info("Telegram: прямое подключение без прокси")
+
 bot = Bot(token=TOKEN, session=session)
 dp = Dispatcher()
-
 
 async def safe_edit_text(callback: types.CallbackQuery, text: str, reply_markup=None, parse_mode: str | None = "Markdown"):
     try:
